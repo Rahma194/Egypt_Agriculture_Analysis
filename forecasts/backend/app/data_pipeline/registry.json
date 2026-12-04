@@ -1,0 +1,62 @@
+{
+  "Agricultural_Data_Cleaned.csv": {
+    "file": "Data/Agricultural_Data_Cleaned.csv",
+    "schema": {"crop":"string","gov":"string","year":"integer","season":"string","area":"float","production":"float","yield":"float"},
+    "units": {"area":"unknown in source","production":"unknown in source","yield":"unknown in source"},
+    "geography": "Egypt, 28 governorate categories",
+    "time": "2010-2024",
+    "granularity": "crop-governorate-year-season",
+    "validation_rules": ["year integer","crop, gov, and season non-empty","area, production, and yield non-negative","duplicate join-key rows forbidden"]
+  },
+  "egypt_climate_clean.csv": {
+    "file": "Data/egypt_climate_clean.csv",
+    "schema": {"governorate":"string","year":"integer","month":"string","climate_numeric_fields":"float"},
+    "units": "Undocumented by source file",
+    "geography": "27 governorates",
+    "time": "2001-2026",
+    "granularity": "governorate-year-month",
+    "validation_rules": ["year integer","governorate and month non-empty","governorate-year-month unique","22 columns present"]
+  },
+  "Water_Consumption_Crops_clean.csv": {
+    "file": "Data/Water_Consumption_Crops_clean.csv",
+    "schema": {"crop":"string","season":"string","year":"integer","water_consumption":"float"},
+    "units": {"water_consumption":"Undocumented"},
+    "geography": "National",
+    "time": "2011-2023",
+    "granularity": "crop-season-year",
+    "validation_rules": ["year integer","crop and season non-empty","water consumption non-negative or missing"]
+  },
+  "Water_Consumption_GOV_clean.csv": {
+    "file": "Data/Water_Consumption_GOV_clean.csv",
+    "schema": {"gov":"string","water_source":"string","season":"string","year":"integer","water_consumption":"float"},
+    "units": {"water_consumption":"Undocumented"},
+    "geography": "26 governorates",
+    "time": "2011-2023",
+    "granularity": "governorate-water_source-season-year",
+    "validation_rules": ["water source in approved dictionary","surface and groundwater remain separate"]
+  },
+  "cleaned_capita.csv": {
+    "file": "Data/cleaned_capita.csv",
+    "schema": {"crop":"string","year":"integer","avg_per_capita":"float"},
+    "units": {"avg_per_capita":"Undocumented"},
+    "geography": "National",
+    "time": "2010-2023",
+    "granularity": "crop-year"
+  },
+  "cleaned_imports_exports.csv": {
+    "file": "Data/cleaned_imports_exports.csv",
+    "schema": {"crop":"string","year":"integer","imports":"integer","exports":"integer","imports_value":"integer","exports_value":"integer"},
+    "units": "Quantity and value units undocumented",
+    "geography": "National",
+    "time": "2013-2023",
+    "granularity": "crop-year"
+  },
+  "Total.csv": {
+    "file": "Data/Total.csv",
+    "schema": {"year":"integer","Cropped Area":"float","Cultivated Area":"float","Total Agricultural Water Use":"float","Irrigation Water Used at Field Level":"float","Total Agro-Food Exports":"float","Total Agro-Food Imports":"float"},
+    "units": "Undocumented",
+    "geography": "National",
+    "time": "2012-2024",
+    "granularity": "national-year"
+  }
+}

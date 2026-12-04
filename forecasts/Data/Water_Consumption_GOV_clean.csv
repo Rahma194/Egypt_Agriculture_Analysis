@@ -1,0 +1,1405 @@
+gov,water_source,season,year,water_consumption
+Luxor,Surface_Water,Winter,2011,70703.0
+Fayoum,Surface_Water,Winter,2011,784952.0
+Kafr El Sheikh,Surface_Water,Winter,2011,899221.0
+Bani Suef,Surface_Water,Winter,2011,497020.0
+Port Said,Surface_Water,Winter,2011,
+Damietta,Surface_Water,Winter,2011,184259.0
+Ismailia,Surface_Water,Winter,2011,141179.0
+Monufia,Surface_Water,Winter,2011,565524.0
+Sohag,Surface_Water,Winter,2011,585877.0
+Minya,Surface_Water,Winter,2011,756193.0
+Suez,Surface_Water,Winter,2011,19308.0
+Qena,Surface_Water,Winter,2011,204704.0
+Sharqiya,Surface_Water,Winter,2011,1019633.0
+Asyut,Surface_Water,Winter,2011,633813.0
+Aswan,Surface_Water,Winter,2011,36020.0
+Beheira,Surface_Water,Winter,2011,1115178.0
+Dakahlia,Surface_Water,Winter,2011,966255.0
+Qalyoubia,Surface_Water,Winter,2011,208318.0
+Giza,Surface_Water,Winter,2011,199170.0
+Gharbiya,Surface_Water,Winter,2011,597224.0
+Cairo,Surface_Water,Winter,2011,64744.0
+Alexandria,Surface_Water,Winter,2011,13463.0
+New Vally,Groundwater,Winter,2011,165343.0
+Marsa Matrouh,Groundwater,Winter,2011,100809.0
+North Sinai,Groundwater,Winter,2011,1941.0
+South Sinai,Groundwater,Winter,2011,87.0
+Giza,Groundwater,Winter,2011,8192.0
+Luxor,Surface_Water,Winter,2012,86429.9
+Fayoum,Surface_Water,Winter,2012,725585.8
+Kafr El Sheikh,Surface_Water,Winter,2012,819707.0
+Bani Suef,Surface_Water,Winter,2012,436435.0
+Port Said,Surface_Water,Winter,2012,
+Damietta,Surface_Water,Winter,2012,183419.0
+Ismailia,Surface_Water,Winter,2012,126842.0
+Monufia,Surface_Water,Winter,2012,502433.0
+Sohag,Surface_Water,Winter,2012,646770.0
+Minya,Surface_Water,Winter,2012,670131.0
+Suez,Surface_Water,Winter,2012,17344.0
+Qena,Surface_Water,Winter,2012,242271.0
+Sharqiya,Surface_Water,Winter,2012,958052.0
+Asyut,Surface_Water,Winter,2012,755724.0
+Aswan,Surface_Water,Winter,2012,47065.2
+Beheira,Surface_Water,Winter,2012,1082780.0
+Dakahlia,Surface_Water,Winter,2012,932325.0
+Qalyoubia,Surface_Water,Winter,2012,196859.0
+Giza,Surface_Water,Winter,2012,2750812.0
+Gharbiya,Surface_Water,Winter,2012,556043.0
+Cairo,Surface_Water,Winter,2012,3371.0
+Alexandria,Surface_Water,Winter,2012,13160.0
+New Vally,Groundwater,Winter,2012,196486.0
+Marsa Matrouh,Groundwater,Winter,2012,144828.0
+North Sinai,Groundwater,Winter,2012,9249.0
+South Sinai,Groundwater,Winter,2012,611.0
+Giza,Groundwater,Winter,2012,6750.0
+Luxor,Surface_Water,Winter,2013,96429.4
+Fayoum,Surface_Water,Winter,2013,840772.6
+Kafr El Sheikh,Surface_Water,Winter,2013,1118845.5
+Bani Suef,Surface_Water,Winter,2013,519077.0
+Port Said,Surface_Water,Winter,2013,
+Damietta,Surface_Water,Winter,2013,228992.8
+Ismailia,Surface_Water,Winter,2013,159024.2
+Monufia,Surface_Water,Winter,2013,659254.5
+Sohag,Surface_Water,Winter,2013,762875.5
+Minya,Surface_Water,Winter,2013,766847.0
+Suez,Surface_Water,Winter,2013,19565.1
+Qena,Surface_Water,Winter,2013,271360.3
+Sharqiya,Surface_Water,Winter,2013,1234549.0
+Asyut,Surface_Water,Winter,2013,795093.9
+Aswan,Surface_Water,Winter,2013,48877.4
+Beheira,Surface_Water,Winter,2013,1369830.3
+Dakahlia,Surface_Water,Winter,2013,1202039.3
+Qalyoubia,Surface_Water,Winter,2013,248767.4
+Giza,Surface_Water,Winter,2013,296595.9
+Gharbiya,Surface_Water,Winter,2013,716676.5
+Cairo,Surface_Water,Winter,2013,2916.9
+Alexandria,Surface_Water,Winter,2013,134128.5
+New Vally,Groundwater,Winter,2013,217805.0
+Marsa Matrouh,Groundwater,Winter,2013,248.0
+North Sinai,Groundwater,Winter,2013,5273.0
+South Sinai,Groundwater,Winter,2013,1601.0
+Giza,Groundwater,Winter,2013,29561.0
+Luxor,Surface_Water,Winter,2014,92294.6
+Fayoum,Surface_Water,Winter,2014,850006.4
+Kafr El Sheikh,Surface_Water,Winter,2014,1108843.4
+Bani Suef,Surface_Water,Winter,2014,523251.5
+Port Said,Surface_Water,Winter,2014,
+Damietta,Surface_Water,Winter,2014,225690.5
+Ismailia,Surface_Water,Winter,2014,154543.3
+Monufia,Surface_Water,Winter,2014,626513.9
+Sohag,Surface_Water,Winter,2014,792941.8
+Minya,Surface_Water,Winter,2014,816704.3
+Suez,Surface_Water,Winter,2014,21738.0
+Qena,Surface_Water,Winter,2014,277279.4
+Sharqiya,Surface_Water,Winter,2014,1220180.6
+Asyut,Surface_Water,Winter,2014,835305.5
+Aswan,Surface_Water,Winter,2014,49997.4
+Beheira,Surface_Water,Winter,2014,1388000.5
+Dakahlia,Surface_Water,Winter,2014,1245457.4
+Qalyoubia,Surface_Water,Winter,2014,247186.0
+Giza,Surface_Water,Winter,2014,319876.3
+Gharbiya,Surface_Water,Winter,2014,694189.8
+Cairo,Surface_Water,Winter,2014,2755.6
+Alexandria,Surface_Water,Winter,2014,115210.4
+New Vally,Groundwater,Winter,2014,289129.0
+Marsa Matrouh,Groundwater,Winter,2014,76686.0
+North Sinai,Groundwater,Winter,2014,4244.0
+South Sinai,Groundwater,Winter,2014,1926.0
+Giza,Groundwater,Winter,2014,24794.0
+Luxor,Surface_Water,Winter,2015,88510.0
+Fayoum,Surface_Water,Winter,2015,881040.0
+Kafr El Sheikh,Surface_Water,Winter,2015,1121284.0
+Bani Suef,Surface_Water,Winter,2015,492684.0
+Port Said,Surface_Water,Winter,2015,
+Damietta,Surface_Water,Winter,2015,222253.0
+Ismailia,Surface_Water,Winter,2015,155816.0
+Monufia,Surface_Water,Winter,2015,634064.0
+Sohag,Surface_Water,Winter,2015,803103.0
+Minya,Surface_Water,Winter,2015,793582.0
+Suez,Surface_Water,Winter,2015,14595.0
+Qena,Surface_Water,Winter,2015,274386.0
+Sharqiya,Surface_Water,Winter,2015,1289446.0
+Asyut,Surface_Water,Winter,2015,836672.0
+Aswan,Surface_Water,Winter,2015,51787.0
+Beheira,Surface_Water,Winter,2015,1383394.0
+Dakahlia,Surface_Water,Winter,2015,1187360.0
+Qalyoubia,Surface_Water,Winter,2015,257508.0
+Giza,Surface_Water,Winter,2015,311022.0
+Gharbiya,Surface_Water,Winter,2015,690742.0
+Cairo,Surface_Water,Winter,2015,2308.0
+Alexandria,Surface_Water,Winter,2015,111669.0
+New Vally,Groundwater,Winter,2015,307083.0
+Marsa Matrouh,Groundwater,Winter,2015,247756.0
+North Sinai,Groundwater,Winter,2015,10954.0
+South Sinai,Groundwater,Winter,2015,2664.0
+Giza,Groundwater,Winter,2015,60801.0
+Luxor,Surface_Water,Winter,2016,125366.0
+Fayoum,Surface_Water,Winter,2016,1143603.0
+Kafr El Sheikh,Surface_Water,Winter,2016,1110358.0
+Bani Suef,Surface_Water,Winter,2016,745326.0
+Port Said,Surface_Water,Winter,2016,
+Damietta,Surface_Water,Winter,2016,212081.0
+Ismailia,Surface_Water,Winter,2016,166194.0
+Monufia,Surface_Water,Winter,2016,662637.0
+Sohag,Surface_Water,Winter,2016,1015302.0
+Minya,Surface_Water,Winter,2016,1012528.0
+Suez,Surface_Water,Winter,2016,14959.0
+Qena,Surface_Water,Winter,2016,344429.0
+Sharqiya,Surface_Water,Winter,2016,1299750.0
+Asyut,Surface_Water,Winter,2016,1005727.0
+Aswan,Surface_Water,Winter,2016,65260.0
+Beheira,Surface_Water,Winter,2016,1374720.0
+Dakahlia,Surface_Water,Winter,2016,1200284.0
+Qalyoubia,Surface_Water,Winter,2016,250031.0
+Giza,Surface_Water,Winter,2016,362722.0
+Gharbiya,Surface_Water,Winter,2016,708486.0
+Cairo,Surface_Water,Winter,2016,562.6
+Alexandria,Surface_Water,Winter,2016,111152.0
+New Vally,Groundwater,Winter,2016,305342.0
+Marsa Matrouh,Groundwater,Winter,2016,261478.0
+North Sinai,Groundwater,Winter,2016,19055.0
+South Sinai,Groundwater,Winter,2016,2361.0
+Giza,Groundwater,Winter,2016,44056.0
+Luxor,Surface_Water,Winter,2017,68116.0
+Fayoum,Surface_Water,Winter,2017,909998.0
+Kafr El Sheikh,Surface_Water,Winter,2017,1084447.0
+Bani Suef,Surface_Water,Winter,2017,646716.0
+Port Said,Surface_Water,Winter,2017,134510.0
+Damietta,Surface_Water,Winter,2017,201212.0
+Ismailia,Surface_Water,Winter,2017,116830.0
+Monufia,Surface_Water,Winter,2017,611135.0
+Sohag,Surface_Water,Winter,2017,707287.0
+Minya,Surface_Water,Winter,2017,843997.0
+Suez,Surface_Water,Winter,2017,23012.0
+Qena,Surface_Water,Winter,2017,229233.0
+Sharqiya,Surface_Water,Winter,2017,1221461.0
+Asyut,Surface_Water,Winter,2017,685282.0
+Aswan,Surface_Water,Winter,2017,41807.0
+Beheira,Surface_Water,Winter,2017,1293128.0
+Dakahlia,Surface_Water,Winter,2017,1103764.0
+Qalyoubia,Surface_Water,Winter,2017,245930.0
+Giza,Surface_Water,Winter,2017,311552.0
+Gharbiya,Surface_Water,Winter,2017,607902.0
+Cairo,Surface_Water,Winter,2017,1864.0
+Alexandria,Surface_Water,Winter,2017,121610.0
+New Vally,Groundwater,Winter,2017,321843.0
+Marsa Matrouh,Groundwater,Winter,2017,166043.0
+North Sinai,Groundwater,Winter,2017,1033.0
+South Sinai,Groundwater,Winter,2017,2812.0
+Giza,Groundwater,Winter,2017,18956.0
+Luxor,Surface_Water,Winter,2018,82979.0
+Fayoum,Surface_Water,Winter,2018,807134.0
+Kafr El Sheikh,Surface_Water,Winter,2018,1096671.0
+Bani Suef,Surface_Water,Winter,2018,547469.0
+Port Said,Surface_Water,Winter,2018,138726.0
+Damietta,Surface_Water,Winter,2018,192098.0
+Ismailia,Surface_Water,Winter,2018,150176.0
+Monufia,Surface_Water,Winter,2018,572985.0
+Sohag,Surface_Water,Winter,2018,758026.0
+Minya,Surface_Water,Winter,2018,757069.0
+Suez,Surface_Water,Winter,2018,23503.0
+Qena,Surface_Water,Winter,2018,248351.0
+Sharqiya,Surface_Water,Winter,2018,1218163.0
+Asyut,Surface_Water,Winter,2018,768117.0
+Aswan,Surface_Water,Winter,2018,46257.0
+Beheira,Surface_Water,Winter,2018,1276159.0
+Dakahlia,Surface_Water,Winter,2018,1101463.0
+Qalyoubia,Surface_Water,Winter,2018,222660.0
+Giza,Surface_Water,Winter,2018,296866.0
+Gharbiya,Surface_Water,Winter,2018,633799.0
+Cairo,Surface_Water,Winter,2018,1200.0
+Alexandria,Surface_Water,Winter,2018,118183.0
+New Vally,Groundwater,Winter,2018,356731.0
+Marsa Matrouh,Groundwater,Winter,2018,87493.0
+North Sinai,Groundwater,Winter,2018,1852.0
+South Sinai,Groundwater,Winter,2018,2811.0
+Giza,Groundwater,Winter,2018,18886.0
+Luxor,Surface_Water,Winter,2019,90449.0
+Fayoum,Surface_Water,Winter,2019,880280.0
+Kafr El Sheikh,Surface_Water,Winter,2019,1340237.0
+Bani Suef,Surface_Water,Winter,2019,656473.0
+Port Said,Surface_Water,Winter,2019,274882.0
+Damietta,Surface_Water,Winter,2019,218951.0
+Ismailia,Surface_Water,Winter,2019,145923.0
+Monufia,Surface_Water,Winter,2019,583600.0
+Sohag,Surface_Water,Winter,2019,786192.0
+Minya,Surface_Water,Winter,2019,814365.0
+Suez,Surface_Water,Winter,2019,22236.0
+Qena,Surface_Water,Winter,2019,248027.0
+Sharqiya,Surface_Water,Winter,2019,1336627.0
+Asyut,Surface_Water,Winter,2019,801102.0
+Aswan,Surface_Water,Winter,2019,45146.0
+Beheira,Surface_Water,Winter,2019,1479276.0
+Dakahlia,Surface_Water,Winter,2019,1298059.0
+Qalyoubia,Surface_Water,Winter,2019,253677.0
+Giza,Surface_Water,Winter,2019,270225.0
+Gharbiya,Surface_Water,Winter,2019,741450.0
+Cairo,Surface_Water,Winter,2019,328.0
+Alexandria,Surface_Water,Winter,2019,154059.0
+New Vally,Groundwater,Winter,2019,352400.0
+Marsa Matrouh,Groundwater,Winter,2019,217072.0
+North Sinai,Groundwater,Winter,2019,4140.0
+South Sinai,Groundwater,Winter,2019,890.0
+Giza,Groundwater,Winter,2019,13876.0
+Luxor,Surface_Water,Winter,2020,84736.0
+Fayoum,Surface_Water,Winter,2020,828328.0
+Kafr El Sheikh,Surface_Water,Winter,2020,1108011.0
+Bani Suef,Surface_Water,Winter,2020,788376.0
+Port Said,Surface_Water,Winter,2020,103556.0
+Damietta,Surface_Water,Winter,2020,230490.0
+Ismailia,Surface_Water,Winter,2020,140676.0
+Monufia,Surface_Water,Winter,2020,615993.0
+Sohag,Surface_Water,Winter,2020,784436.0
+Minya,Surface_Water,Winter,2020,2727944.0
+Suez,Surface_Water,Winter,2020,19573.0
+Qena,Surface_Water,Winter,2020,239002.0
+Sharqiya,Surface_Water,Winter,2020,1334937.0
+Asyut,Surface_Water,Winter,2020,753841.0
+Aswan,Surface_Water,Winter,2020,61135.0
+Beheira,Surface_Water,Winter,2020,1441071.0
+Dakahlia,Surface_Water,Winter,2020,1216840.0
+Qalyoubia,Surface_Water,Winter,2020,262263.0
+Giza,Surface_Water,Winter,2020,271348.0
+Gharbiya,Surface_Water,Winter,2020,733845.0
+Cairo,Surface_Water,Winter,2020,1136.0
+Alexandria,Surface_Water,Winter,2020,145192.0
+New Vally,Groundwater,Winter,2020,439883.0
+Marsa Matrouh,Groundwater,Winter,2020,48404.0
+North Sinai,Groundwater,Winter,2020,479.0
+South Sinai,Groundwater,Winter,2020,584.0
+Giza,Groundwater,Winter,2020,15209.0
+Luxor,Surface_Water,Winter,2021,92125.0
+Fayoum,Surface_Water,Winter,2021,881702.0
+Kafr El Sheikh,Surface_Water,Winter,2021,1107657.0
+Bani Suef,Surface_Water,Winter,2021,723306.0
+Port Said,Surface_Water,Winter,2021,131800.0
+Damietta,Surface_Water,Winter,2021,212686.0
+Ismailia,Surface_Water,Winter,2021,132755.0
+Monufia,Surface_Water,Winter,2021,607257.0
+Sohag,Surface_Water,Winter,2021,921931.0
+Minya,Surface_Water,Winter,2021,1039151.0
+Suez,Surface_Water,Winter,2021,17407.0
+Qena,Surface_Water,Winter,2021,282252.0
+Sharqiya,Surface_Water,Winter,2021,1267586.0
+Asyut,Surface_Water,Winter,2021,874307.0
+Aswan,Surface_Water,Winter,2021,60436.0
+Beheira,Surface_Water,Winter,2021,1435706.0
+Dakahlia,Surface_Water,Winter,2021,1181597.0
+Qalyoubia,Surface_Water,Winter,2021,262278.0
+Giza,Surface_Water,Winter,2021,325134.0
+Gharbiya,Surface_Water,Winter,2021,716639.0
+Cairo,Surface_Water,Winter,2021,365.0
+Alexandria,Surface_Water,Winter,2021,127200.0
+New Vally,Groundwater,Winter,2021,530381.0
+Marsa Matrouh,Groundwater,Winter,2021,47605.0
+North Sinai,Groundwater,Winter,2021,653.0
+South Sinai,Groundwater,Winter,2021,620.0
+Giza,Groundwater,Winter,2021,20395.0
+Luxor,Surface_Water,Winter,2022,72402.0
+Fayoum,Surface_Water,Winter,2022,780437.0
+Kafr El Sheikh,Surface_Water,Winter,2022,1128465.0
+Bani Suef,Surface_Water,Winter,2022,589517.0
+Port Said,Surface_Water,Winter,2022,136996.0
+Damietta,Surface_Water,Winter,2022,207559.0
+Ismailia,Surface_Water,Winter,2022,135966.0
+Monufia,Surface_Water,Winter,2022,536597.0
+Sohag,Surface_Water,Winter,2022,807422.0
+Minya,Surface_Water,Winter,2022,872296.0
+Suez,Surface_Water,Winter,2022,24590.0
+Qena,Surface_Water,Winter,2022,244052.0
+Sharqiya,Surface_Water,Winter,2022,1288863.0
+Asyut,Surface_Water,Winter,2022,770052.0
+Aswan,Surface_Water,Winter,2022,44030.0
+Beheira,Surface_Water,Winter,2022,1100489.0
+Dakahlia,Surface_Water,Winter,2022,1112913.0
+Qalyoubia,Surface_Water,Winter,2022,246315.0
+Giza,Surface_Water,Winter,2022,252099.0
+Gharbiya,Surface_Water,Winter,2022,704034.0
+Cairo,Surface_Water,Winter,2022,691.0
+Alexandria,Surface_Water,Winter,2022,93537.0
+New Vally,Groundwater,Winter,2022,530381.0
+Marsa Matrouh,Groundwater,Winter,2022,50095.0
+North Sinai,Groundwater,Winter,2022,1058.0
+South Sinai,Groundwater,Winter,2022,1686.0
+Giza,Groundwater,Winter,2022,101629.0
+Luxor,Surface_Water,Winter,2023,80195.0
+Fayoum,Surface_Water,Winter,2023,932638.0
+Kafr El Sheikh,Surface_Water,Winter,2023,1118328.0
+Bani Suef,Surface_Water,Winter,2023,638493.0
+Port Said,Surface_Water,Winter,2023,182725.0
+Damietta,Surface_Water,Winter,2023,228850.0
+Ismailia,Surface_Water,Winter,2023,103946.0
+Monufia,Surface_Water,Winter,2023,518430.0
+Sohag,Surface_Water,Winter,2023,743889.0
+Minya,Surface_Water,Winter,2023,940361.0
+Suez,Surface_Water,Winter,2023,17843.0
+Qena,Surface_Water,Winter,2023,221020.0
+Sharqiya,Surface_Water,Winter,2023,1285923.0
+Asyut,Surface_Water,Winter,2023,751320.0
+Aswan,Surface_Water,Winter,2023,43300.0
+Beheira,Surface_Water,Winter,2023,1234461.0
+Dakahlia,Surface_Water,Winter,2023,1111267.0
+Qalyoubia,Surface_Water,Winter,2023,242178.0
+Giza,Surface_Water,Winter,2023,247219.0
+Gharbiya,Surface_Water,Winter,2023,678179.0
+Cairo,Surface_Water,Winter,2023,688.0
+Alexandria,Surface_Water,Winter,2023,86932.0
+New Vally,Groundwater,Winter,2023,582495.0
+Marsa Matrouh,Groundwater,Winter,2023,93831.0
+North Sinai,Groundwater,Winter,2023,927.0
+South Sinai,Groundwater,Winter,2023,2703.0
+Giza,Groundwater,Winter,2023,126075.0
+Luxor,Surface_Water,Summer,2011,612364.0
+Fayoum,Surface_Water,Summer,2011,800112.0
+Kafr El Sheikh,Surface_Water,Summer,2011,1994980.0
+Bani Suef,Surface_Water,Summer,2011,490117.0
+Port Said,Surface_Water,Summer,2011,13818.0
+Damietta,Surface_Water,Summer,2011,385193.0
+Ismailia,Surface_Water,Summer,2011,203370.0
+Monufia,Surface_Water,Summer,2011,657735.0
+Sohag,Surface_Water,Summer,2011,913143.0
+Minya,Surface_Water,Summer,2011,1330379.0
+Suez,Surface_Water,Summer,2011,22707.0
+Qena,Surface_Water,Summer,2011,1270557.0
+Sharqiya,Surface_Water,Summer,2011,1888979.0
+Asyut,Surface_Water,Summer,2011,919156.0
+Aswan,Surface_Water,Summer,2011,585295.0
+Beheira,Surface_Water,Summer,2011,2311064.0
+Dakahlia,Surface_Water,Summer,2011,2247154.0
+Qalyoubia,Surface_Water,Summer,2011,329340.0
+Giza,Surface_Water,Summer,2011,455176.0
+Gharbiya,Surface_Water,Summer,2011,945808.0
+Cairo,Surface_Water,Summer,2011,5101.0
+Alexandria,Surface_Water,Summer,2011,53407.0
+New Vally,Groundwater,Summer,2011,83921.0
+Marsa Matrouh,Groundwater,Summer,2011,19034.0
+North Sinai,Groundwater,Summer,2011,1175.0
+South Sinai,Groundwater,Summer,2011,51.0
+Giza,Groundwater,Summer,2011,3307.0
+Luxor,Surface_Water,Summer,2012,686954.0
+Fayoum,Surface_Water,Summer,2012,908835.0
+Kafr El Sheikh,Surface_Water,Summer,2012,1765425.0
+Bani Suef,Surface_Water,Summer,2012,798012.0
+Port Said,Surface_Water,Summer,2012,8431.0
+Damietta,Surface_Water,Summer,2012,350693.0
+Ismailia,Surface_Water,Summer,2012,205597.0
+Monufia,Surface_Water,Summer,2012,772840.0
+Sohag,Surface_Water,Summer,2012,1052153.0
+Minya,Surface_Water,Summer,2012,1383198.0
+Suez,Surface_Water,Summer,2012,11242.0
+Qena,Surface_Water,Summer,2012,1519594.0
+Sharqiya,Surface_Water,Summer,2012,1838815.0
+Asyut,Surface_Water,Summer,2012,1054179.0
+Aswan,Surface_Water,Summer,2012,662928.0
+Beheira,Surface_Water,Summer,2012,2112548.0
+Dakahlia,Surface_Water,Summer,2012,2042925.0
+Qalyoubia,Surface_Water,Summer,2012,349068.0
+Giza,Surface_Water,Summer,2012,488820.0
+Gharbiya,Surface_Water,Summer,2012,1023352.0
+Cairo,Surface_Water,Summer,2012,4215.0
+Alexandria,Surface_Water,Summer,2012,168946.0
+New Vally,Groundwater,Summer,2012,92866.0
+Marsa Matrouh,Groundwater,Summer,2012,27675.0
+North Sinai,Groundwater,Summer,2012,3278.0
+South Sinai,Groundwater,Summer,2012,75.0
+Giza,Groundwater,Summer,2012,1215.0
+Luxor,Surface_Water,Summer,2013,731634.0
+Fayoum,Surface_Water,Summer,2013,959246.0
+Kafr El Sheikh,Surface_Water,Summer,2013,2474698.0
+Bani Suef,Surface_Water,Summer,2013,615428.0
+Port Said,Surface_Water,Summer,2013,5817.0
+Damietta,Surface_Water,Summer,2013,477026.0
+Ismailia,Surface_Water,Summer,2013,198667.0
+Monufia,Surface_Water,Summer,2013,691714.0
+Sohag,Surface_Water,Summer,2013,1091413.0
+Minya,Surface_Water,Summer,2013,1378284.0
+Suez,Surface_Water,Summer,2013,21194.0
+Qena,Surface_Water,Summer,2013,1575685.0
+Sharqiya,Surface_Water,Summer,2013,2406958.0
+Asyut,Surface_Water,Summer,2013,1086193.0
+Aswan,Surface_Water,Summer,2013,679897.0
+Beheira,Surface_Water,Summer,2013,2449501.0
+Dakahlia,Surface_Water,Summer,2013,2919633.0
+Qalyoubia,Surface_Water,Summer,2013,343871.0
+Giza,Surface_Water,Summer,2013,401769.0
+Gharbiya,Surface_Water,Summer,2013,1318840.0
+Cairo,Surface_Water,Summer,2013,3208.0
+Alexandria,Surface_Water,Summer,2013,172616.0
+New Vally,Groundwater,Summer,2013,81978.0
+Marsa Matrouh,Groundwater,Summer,2013,98.0
+North Sinai,Groundwater,Summer,2013,2390.0
+South Sinai,Groundwater,Summer,2013,129.0
+Giza,Groundwater,Summer,2013,14097.0
+Luxor,Surface_Water,Summer,2014,751825.0
+Fayoum,Surface_Water,Summer,2014,1055370.0
+Kafr El Sheikh,Surface_Water,Summer,2014,2499066.0
+Bani Suef,Surface_Water,Summer,2014,640497.0
+Port Said,Surface_Water,Summer,2014,
+Damietta,Surface_Water,Summer,2014,505169.0
+Ismailia,Surface_Water,Summer,2014,186158.0
+Monufia,Surface_Water,Summer,2014,857735.0
+Sohag,Surface_Water,Summer,2014,1141668.0
+Minya,Surface_Water,Summer,2014,1395344.0
+Suez,Surface_Water,Summer,2014,27940.0
+Qena,Surface_Water,Summer,2014,1571989.0
+Sharqiya,Surface_Water,Summer,2014,2475894.0
+Asyut,Surface_Water,Summer,2014,1139688.0
+Aswan,Surface_Water,Summer,2014,749627.0
+Beheira,Surface_Water,Summer,2014,2684884.0
+Dakahlia,Surface_Water,Summer,2014,3025858.0
+Qalyoubia,Surface_Water,Summer,2014,494426.0
+Giza,Surface_Water,Summer,2014,417678.0
+Gharbiya,Surface_Water,Summer,2014,1453695.0
+Cairo,Surface_Water,Summer,2014,3112.0
+Alexandria,Surface_Water,Summer,2014,164368.0
+New Vally,Groundwater,Summer,2014,98398.0
+Marsa Matrouh,Groundwater,Summer,2014,71115.0
+North Sinai,Groundwater,Summer,2014,2277.0
+South Sinai,Groundwater,Summer,2014,429.0
+Giza,Groundwater,Summer,2014,18016.0
+Luxor,Surface_Water,Summer,2015,819980.0
+Fayoum,Surface_Water,Summer,2015,922415.0
+Kafr El Sheikh,Surface_Water,Summer,2015,1986079.0
+Bani Suef,Surface_Water,Summer,2015,609468.0
+Port Said,Surface_Water,Summer,2015,
+Damietta,Surface_Water,Summer,2015,394353.0
+Ismailia,Surface_Water,Summer,2015,185870.0
+Monufia,Surface_Water,Summer,2015,842039.0
+Sohag,Surface_Water,Summer,2015,1162314.0
+Minya,Surface_Water,Summer,2015,1383265.0
+Suez,Surface_Water,Summer,2015,31793.0
+Qena,Surface_Water,Summer,2015,1541105.0
+Sharqiya,Surface_Water,Summer,2015,2110457.0
+Asyut,Surface_Water,Summer,2015,1123618.0
+Aswan,Surface_Water,Summer,2015,741368.0
+Beheira,Surface_Water,Summer,2015,2412622.0
+Dakahlia,Surface_Water,Summer,2015,2287132.0
+Qalyoubia,Surface_Water,Summer,2015,415106.0
+Giza,Surface_Water,Summer,2015,379140.0
+Gharbiya,Surface_Water,Summer,2015,1145823.0
+Cairo,Surface_Water,Summer,2015,2440.0
+Alexandria,Surface_Water,Summer,2015,150682.0
+New Vally,Groundwater,Summer,2015,90426.0
+Marsa Matrouh,Groundwater,Summer,2015,46373.0
+North Sinai,Groundwater,Summer,2015,2932.0
+South Sinai,Groundwater,Summer,2015,239.0
+Giza,Groundwater,Summer,2015,19206.0
+Luxor,Surface_Water,Summer,2016,844814.0
+Fayoum,Surface_Water,Summer,2016,1311843.0
+Kafr El Sheikh,Surface_Water,Summer,2016,2526910.0
+Bani Suef,Surface_Water,Summer,2016,866805.0
+Port Said,Surface_Water,Summer,2016,
+Damietta,Surface_Water,Summer,2016,428466.0
+Ismailia,Surface_Water,Summer,2016,204664.0
+Monufia,Surface_Water,Summer,2016,991141.0
+Sohag,Surface_Water,Summer,2016,1459758.0
+Minya,Surface_Water,Summer,2016,1960311.0
+Suez,Surface_Water,Summer,2016,33858.0
+Qena,Surface_Water,Summer,2016,1691541.0
+Sharqiya,Surface_Water,Summer,2016,2615913.0
+Asyut,Surface_Water,Summer,2016,1375237.0
+Aswan,Surface_Water,Summer,2016,756314.0
+Beheira,Surface_Water,Summer,2016,3495271.0
+Dakahlia,Surface_Water,Summer,2016,2588674.0
+Qalyoubia,Surface_Water,Summer,2016,493959.0
+Giza,Surface_Water,Summer,2016,479839.0
+Gharbiya,Surface_Water,Summer,2016,1464349.0
+Cairo,Surface_Water,Summer,2016,1368.0
+Alexandria,Surface_Water,Summer,2016,183280.0
+New Vally,Groundwater,Summer,2016,122768.0
+Marsa Matrouh,Groundwater,Summer,2016,67044.0
+North Sinai,Groundwater,Summer,2016,203.0
+South Sinai,Groundwater,Summer,2016,109.0
+Giza,Groundwater,Summer,2016,13979.0
+Luxor,Surface_Water,Summer,2017,750785.0
+Fayoum,Surface_Water,Summer,2017,1407917.0
+Kafr El Sheikh,Surface_Water,Summer,2017,2500637.0
+Bani Suef,Surface_Water,Summer,2017,849386.0
+Port Said,Surface_Water,Summer,2017,191725.0
+Damietta,Surface_Water,Summer,2017,443293.0
+Ismailia,Surface_Water,Summer,2017,178594.0
+Monufia,Surface_Water,Summer,2017,1042354.0
+Sohag,Surface_Water,Summer,2017,1390126.0
+Minya,Surface_Water,Summer,2017,1963557.0
+Suez,Surface_Water,Summer,2017,23719.0
+Qena,Surface_Water,Summer,2017,1544024.0
+Sharqiya,Surface_Water,Summer,2017,2691185.0
+Asyut,Surface_Water,Summer,2017,1326480.0
+Aswan,Surface_Water,Summer,2017,702457.0
+Beheira,Surface_Water,Summer,2017,3232341.0
+Dakahlia,Surface_Water,Summer,2017,2894733.0
+Qalyoubia,Surface_Water,Summer,2017,445203.0
+Giza,Surface_Water,Summer,2017,429956.0
+Gharbiya,Surface_Water,Summer,2017,1742526.0
+Cairo,Surface_Water,Summer,2017,2790.0
+Alexandria,Surface_Water,Summer,2017,171606.0
+New Vally,Groundwater,Summer,2017,134638.0
+Marsa Matrouh,Groundwater,Summer,2017,43865.0
+North Sinai,Groundwater,Summer,2017,1029.0
+South Sinai,Groundwater,Summer,2017,258.0
+Giza,Groundwater,Summer,2017,11227.0
+Luxor,Surface_Water,Summer,2018,667018.0
+Fayoum,Surface_Water,Summer,2018,1288561.0
+Kafr El Sheikh,Surface_Water,Summer,2018,1910339.0
+Bani Suef,Surface_Water,Summer,2018,805794.0
+Port Said,Surface_Water,Summer,2018,221761.0
+Damietta,Surface_Water,Summer,2018,428950.0
+Ismailia,Surface_Water,Summer,2018,232115.0
+Monufia,Surface_Water,Summer,2018,867732.0
+Sohag,Surface_Water,Summer,2018,1286592.0
+Minya,Surface_Water,Summer,2018,1786738.0
+Suez,Surface_Water,Summer,2018,32000.0
+Qena,Surface_Water,Summer,2018,1459654.0
+Sharqiya,Surface_Water,Summer,2018,2166491.0
+Asyut,Surface_Water,Summer,2018,1175163.0
+Aswan,Surface_Water,Summer,2018,653847.0
+Beheira,Surface_Water,Summer,2018,2342622.0
+Dakahlia,Surface_Water,Summer,2018,1854360.0
+Qalyoubia,Surface_Water,Summer,2018,351385.0
+Giza,Surface_Water,Summer,2018,412261.0
+Gharbiya,Surface_Water,Summer,2018,774301.0
+Cairo,Surface_Water,Summer,2018,1508.0
+Alexandria,Surface_Water,Summer,2018,141184.0
+New Vally,Groundwater,Summer,2018,125818.0
+Marsa Matrouh,Groundwater,Summer,2018,43086.0
+North Sinai,Groundwater,Summer,2018,1205.0
+South Sinai,Groundwater,Summer,2018,255.0
+Giza,Groundwater,Summer,2018,12476.0
+Luxor,Surface_Water,Summer,2019,719412.0
+Fayoum,Surface_Water,Summer,2019,1357196.0
+Kafr El Sheikh,Surface_Water,Summer,2019,2274534.0
+Bani Suef,Surface_Water,Summer,2019,911139.0
+Port Said,Surface_Water,Summer,2019,232349.0
+Damietta,Surface_Water,Summer,2019,398279.0
+Ismailia,Surface_Water,Summer,2019,225280.0
+Monufia,Surface_Water,Summer,2019,703302.0
+Sohag,Surface_Water,Summer,2019,1367334.0
+Minya,Surface_Water,Summer,2019,1844282.0
+Suez,Surface_Water,Summer,2019,30892.0
+Qena,Surface_Water,Summer,2019,1602518.0
+Sharqiya,Surface_Water,Summer,2019,2662031.0
+Asyut,Surface_Water,Summer,2019,1335529.0
+Aswan,Surface_Water,Summer,2019,814657.0
+Beheira,Surface_Water,Summer,2019,2530573.0
+Dakahlia,Surface_Water,Summer,2019,2539445.0
+Qalyoubia,Surface_Water,Summer,2019,374041.0
+Giza,Surface_Water,Summer,2019,443581.0
+Gharbiya,Surface_Water,Summer,2019,932546.0
+Cairo,Surface_Water,Summer,2019,1683.0
+Alexandria,Surface_Water,Summer,2019,231986.0
+New Vally,Groundwater,Summer,2019,150020.0
+Marsa Matrouh,Groundwater,Summer,2019,43873.0
+North Sinai,Groundwater,Summer,2019,661.0
+South Sinai,Groundwater,Summer,2019,481.0
+Giza,Groundwater,Summer,2019,20148.0
+Luxor,Surface_Water,Summer,2020,742572.0
+Fayoum,Surface_Water,Summer,2020,1321065.0
+Kafr El Sheikh,Surface_Water,Summer,2020,2180308.0
+Bani Suef,Surface_Water,Summer,2020,795303.0
+Port Said,Surface_Water,Summer,2020,244311.0
+Damietta,Surface_Water,Summer,2020,381332.0
+Ismailia,Surface_Water,Summer,2020,203041.0
+Monufia,Surface_Water,Summer,2020,756072.0
+Sohag,Surface_Water,Summer,2020,1337939.0
+Minya,Surface_Water,Summer,2020,1845038.0
+Suez,Surface_Water,Summer,2020,34431.0
+Qena,Surface_Water,Summer,2020,1514397.0
+Sharqiya,Surface_Water,Summer,2020,2468481.0
+Asyut,Surface_Water,Summer,2020,1257593.0
+Aswan,Surface_Water,Summer,2020,872596.0
+Beheira,Surface_Water,Summer,2020,2219173.0
+Dakahlia,Surface_Water,Summer,2020,2338586.0
+Qalyoubia,Surface_Water,Summer,2020,332539.0
+Giza,Surface_Water,Summer,2020,412959.0
+Gharbiya,Surface_Water,Summer,2020,890890.0
+Cairo,Surface_Water,Summer,2020,1477.0
+Alexandria,Surface_Water,Summer,2020,228317.0
+New Vally,Groundwater,Summer,2020,194538.0
+Marsa Matrouh,Groundwater,Summer,2020,45701.0
+North Sinai,Groundwater,Summer,2020,277.0
+South Sinai,Groundwater,Summer,2020,482.0
+Giza,Groundwater,Summer,2020,13541.0
+Luxor,Surface_Water,Summer,2021,696281.0
+Fayoum,Surface_Water,Summer,2021,1296591.0
+Kafr El Sheikh,Surface_Water,Summer,2021,2369071.0
+Bani Suef,Surface_Water,Summer,2021,651032.0
+Port Said,Surface_Water,Summer,2021,281944.0
+Damietta,Surface_Water,Summer,2021,401086.0
+Ismailia,Surface_Water,Summer,2021,213520.0
+Monufia,Surface_Water,Summer,2021,758036.0
+Sohag,Surface_Water,Summer,2021,1294554.0
+Minya,Surface_Water,Summer,2021,1768816.0
+Suez,Surface_Water,Summer,2021,26858.0
+Qena,Surface_Water,Summer,2021,1444978.0
+Sharqiya,Surface_Water,Summer,2021,2417808.0
+Asyut,Surface_Water,Summer,2021,1289151.0
+Aswan,Surface_Water,Summer,2021,836162.0
+Beheira,Surface_Water,Summer,2021,2317666.0
+Dakahlia,Surface_Water,Summer,2021,2265588.0
+Qalyoubia,Surface_Water,Summer,2021,354301.0
+Giza,Surface_Water,Summer,2021,400170.0
+Gharbiya,Surface_Water,Summer,2021,910334.0
+Cairo,Surface_Water,Summer,2021,1005.0
+Alexandria,Surface_Water,Summer,2021,221851.0
+New Vally,Groundwater,Summer,2021,134377.0
+Marsa Matrouh,Groundwater,Summer,2021,47110.0
+North Sinai,Groundwater,Summer,2021,716.0
+South Sinai,Groundwater,Summer,2021,1204.0
+Giza,Groundwater,Summer,2021,13226.0
+Luxor,Surface_Water,Summer,2022,649132.0
+Fayoum,Surface_Water,Summer,2022,1303980.0
+Kafr El Sheikh,Surface_Water,Summer,2022,2240796.0
+Bani Suef,Surface_Water,Summer,2022,991937.0
+Port Said,Surface_Water,Summer,2022,242630.0
+Damietta,Surface_Water,Summer,2022,451901.0
+Ismailia,Surface_Water,Summer,2022,158086.0
+Monufia,Surface_Water,Summer,2022,719236.0
+Sohag,Surface_Water,Summer,2022,1332709.0
+Minya,Surface_Water,Summer,2022,1694603.0
+Suez,Surface_Water,Summer,2022,28505.0
+Qena,Surface_Water,Summer,2022,1421945.0
+Sharqiya,Surface_Water,Summer,2022,2481977.0
+Asyut,Surface_Water,Summer,2022,1232570.0
+Aswan,Surface_Water,Summer,2022,644317.0
+Beheira,Surface_Water,Summer,2022,2217889.0
+Dakahlia,Surface_Water,Summer,2022,2485679.0
+Qalyoubia,Surface_Water,Summer,2022,359963.0
+Giza,Surface_Water,Summer,2022,406033.0
+Gharbiya,Surface_Water,Summer,2022,1038667.0
+Cairo,Surface_Water,Summer,2022,766.0
+Alexandria,Surface_Water,Summer,2022,128159.0
+New Vally,Groundwater,Summer,2022,181191.0
+Marsa Matrouh,Groundwater,Summer,2022,54713.0
+North Sinai,Groundwater,Summer,2022,622.0
+South Sinai,Groundwater,Summer,2022,1069.0
+Giza,Groundwater,Summer,2022,102581.0
+Luxor,Surface_Water,Summer,2023,713152.0
+Fayoum,Surface_Water,Summer,2023,1262727.0
+Kafr El Sheikh,Surface_Water,Summer,2023,2418177.0
+Bani Suef,Surface_Water,Summer,2023,890841.0
+Port Said,Surface_Water,Summer,2023,297176.0
+Damietta,Surface_Water,Summer,2023,424286.0
+Ismailia,Surface_Water,Summer,2023,221774.0
+Monufia,Surface_Water,Summer,2023,672369.0
+Sohag,Surface_Water,Summer,2023,1206714.0
+Minya,Surface_Water,Summer,2023,1561971.0
+Suez,Surface_Water,Summer,2023,32218.0
+Qena,Surface_Water,Summer,2023,1383817.0
+Sharqiya,Surface_Water,Summer,2023,2584044.0
+Asyut,Surface_Water,Summer,2023,1053511.0
+Aswan,Surface_Water,Summer,2023,564356.0
+Beheira,Surface_Water,Summer,2023,2854135.0
+Dakahlia,Surface_Water,Summer,2023,2678294.0
+Qalyoubia,Surface_Water,Summer,2023,334981.0
+Giza,Surface_Water,Summer,2023,432103.0
+Gharbiya,Surface_Water,Summer,2023,1056600.0
+Cairo,Surface_Water,Summer,2023,824.0
+Alexandria,Surface_Water,Summer,2023,131650.0
+New Vally,Groundwater,Summer,2023,270705.0
+Marsa Matrouh,Groundwater,Summer,2023,59439.0
+North Sinai,Groundwater,Summer,2023,1110.0
+South Sinai,Groundwater,Summer,2023,1932.0
+Giza,Groundwater,Summer,2023,102261.0
+Luxor,Surface_Water,Nile season,2011,48161.0
+Fayoum,Surface_Water,Nile season,2011,205024.0
+Kafr El Sheikh,Surface_Water,Nile season,2011,24959.0
+Bani Suef,Surface_Water,Nile season,2011,192741.0
+Port Said,Surface_Water,Nile season,2011,
+Damietta,Surface_Water,Nile season,2011,9348.0
+Ismailia,Surface_Water,Nile season,2011,12862.0
+Monufia,Surface_Water,Nile season,2011,75208.0
+Sohag,Surface_Water,Nile season,2011,26956.0
+Minya,Surface_Water,Nile season,2011,123342.0
+Suez,Surface_Water,Nile season,2011,4290.0
+Qena,Surface_Water,Nile season,2011,41322.0
+Sharqiya,Surface_Water,Nile season,2011,26399.0
+Asyut,Surface_Water,Nile season,2011,13787.0
+Aswan,Surface_Water,Nile season,2011,11735.0
+Beheira,Surface_Water,Nile season,2011,107014.0
+Dakahlia,Surface_Water,Nile season,2011,109649.0
+Qalyoubia,Surface_Water,Nile season,2011,4125.0
+Giza,Surface_Water,Nile season,2011,193320.0
+Gharbiya,Surface_Water,Nile season,2011,169963.0
+Cairo,Surface_Water,Nile season,2011,840.0
+Alexandria,Surface_Water,Nile season,2011,9782.0
+New Vally,Groundwater,Nile season,2011,513.0
+Marsa Matrouh,Groundwater,Nile season,2011,
+North Sinai,Groundwater,Nile season,2011,18.0
+South Sinai,Groundwater,Nile season,2011,0.0
+Giza,Groundwater,Nile season,2011,17.0
+Luxor,Surface_Water,Nile season,2012,
+Fayoum,Surface_Water,Nile season,2012,12.0
+Kafr El Sheikh,Surface_Water,Nile season,2012,9.0
+Bani Suef,Surface_Water,Nile season,2012,133637.0
+Port Said,Surface_Water,Nile season,2012,
+Damietta,Surface_Water,Nile season,2012,4846.0
+Ismailia,Surface_Water,Nile season,2012,10429.0
+Monufia,Surface_Water,Nile season,2012,45468.0
+Sohag,Surface_Water,Nile season,2012,82753.0
+Minya,Surface_Water,Nile season,2012,130182.0
+Suez,Surface_Water,Nile season,2012,7068.0
+Qena,Surface_Water,Nile season,2012,44874.0
+Sharqiya,Surface_Water,Nile season,2012,33549.0
+Asyut,Surface_Water,Nile season,2012,9873.0
+Aswan,Surface_Water,Nile season,2012,17328.0
+Beheira,Surface_Water,Nile season,2012,111527.0
+Dakahlia,Surface_Water,Nile season,2012,56215.0
+Qalyoubia,Surface_Water,Nile season,2012,2042.0
+Giza,Surface_Water,Nile season,2012,185882.0
+Gharbiya,Surface_Water,Nile season,2012,165013.0
+Cairo,Surface_Water,Nile season,2012,745.0
+Alexandria,Surface_Water,Nile season,2012,36446.0
+New Vally,Groundwater,Nile season,2012,591.0
+Marsa Matrouh,Groundwater,Nile season,2012,
+North Sinai,Groundwater,Nile season,2012,12.0
+South Sinai,Groundwater,Nile season,2012,0.0
+Giza,Groundwater,Nile season,2012,9.0
+Luxor,Surface_Water,Nile season,2013,44434.0
+Fayoum,Surface_Water,Nile season,2013,203634.0
+Kafr El Sheikh,Surface_Water,Nile season,2013,19375.0
+Bani Suef,Surface_Water,Nile season,2013,114357.0
+Port Said,Surface_Water,Nile season,2013,
+Damietta,Surface_Water,Nile season,2013,15589.0
+Ismailia,Surface_Water,Nile season,2013,15197.0
+Monufia,Surface_Water,Nile season,2013,88515.0
+Sohag,Surface_Water,Nile season,2013,49550.0
+Minya,Surface_Water,Nile season,2013,123496.0
+Suez,Surface_Water,Nile season,2013,
+Qena,Surface_Water,Nile season,2013,29896.0
+Sharqiya,Surface_Water,Nile season,2013,34480.0
+Asyut,Surface_Water,Nile season,2013,10188.0
+Aswan,Surface_Water,Nile season,2013,10151.0
+Beheira,Surface_Water,Nile season,2013,138640.0
+Dakahlia,Surface_Water,Nile season,2013,69486.0
+Qalyoubia,Surface_Water,Nile season,2013,2134.0
+Giza,Surface_Water,Nile season,2013,165541.0
+Gharbiya,Surface_Water,Nile season,2013,49111.0
+Cairo,Surface_Water,Nile season,2013,641.0
+Alexandria,Surface_Water,Nile season,2013,35553.0
+New Vally,Groundwater,Nile season,2013,732.0
+Marsa Matrouh,Groundwater,Nile season,2013,
+North Sinai,Groundwater,Nile season,2013,16.0
+South Sinai,Groundwater,Nile season,2013,0.0
+Giza,Groundwater,Nile season,2013,209.0
+Luxor,Surface_Water,Nile season,2014,26429.0
+Fayoum,Surface_Water,Nile season,2014,175549.0
+Kafr El Sheikh,Surface_Water,Nile season,2014,8739.0
+Bani Suef,Surface_Water,Nile season,2014,112161.0
+Port Said,Surface_Water,Nile season,2014,
+Damietta,Surface_Water,Nile season,2014,5599.0
+Ismailia,Surface_Water,Nile season,2014,8755.0
+Monufia,Surface_Water,Nile season,2014,99530.0
+Sohag,Surface_Water,Nile season,2014,5397.0
+Minya,Surface_Water,Nile season,2014,128154.0
+Suez,Surface_Water,Nile season,2014,2319.0
+Qena,Surface_Water,Nile season,2014,46344.0
+Sharqiya,Surface_Water,Nile season,2014,34254.0
+Asyut,Surface_Water,Nile season,2014,9532.0
+Aswan,Surface_Water,Nile season,2014,11709.0
+Beheira,Surface_Water,Nile season,2014,145783.0
+Dakahlia,Surface_Water,Nile season,2014,65007.0
+Qalyoubia,Surface_Water,Nile season,2014,1261.0
+Giza,Surface_Water,Nile season,2014,148864.0
+Gharbiya,Surface_Water,Nile season,2014,178867.0
+Cairo,Surface_Water,Nile season,2014,693.0
+Alexandria,Surface_Water,Nile season,2014,37691.0
+New Vally,Groundwater,Nile season,2014,848.0
+Marsa Matrouh,Groundwater,Nile season,2014,
+North Sinai,Groundwater,Nile season,2014,19.0
+South Sinai,Groundwater,Nile season,2014,0.0
+Giza,Groundwater,Nile season,2014,71.0
+Luxor,Surface_Water,Nile season,2015,20775.0
+Fayoum,Surface_Water,Nile season,2015,165183.0
+Kafr El Sheikh,Surface_Water,Nile season,2015,
+Bani Suef,Surface_Water,Nile season,2015,96090.0
+Port Said,Surface_Water,Nile season,2015,
+Damietta,Surface_Water,Nile season,2015,1255.0
+Ismailia,Surface_Water,Nile season,2015,8140.0
+Monufia,Surface_Water,Nile season,2015,28552.0
+Sohag,Surface_Water,Nile season,2015,3833.0
+Minya,Surface_Water,Nile season,2015,85505.0
+Suez,Surface_Water,Nile season,2015,
+Qena,Surface_Water,Nile season,2015,30971.0
+Sharqiya,Surface_Water,Nile season,2015,34238.0
+Asyut,Surface_Water,Nile season,2015,8940.0
+Aswan,Surface_Water,Nile season,2015,14166.0
+Beheira,Surface_Water,Nile season,2015,95958.0
+Dakahlia,Surface_Water,Nile season,2015,98990.0
+Qalyoubia,Surface_Water,Nile season,2015,2091.0
+Giza,Surface_Water,Nile season,2015,141057.0
+Gharbiya,Surface_Water,Nile season,2015,130967.0
+Cairo,Surface_Water,Nile season,2015,452.0
+Alexandria,Surface_Water,Nile season,2015,36031.0
+New Vally,Groundwater,Nile season,2015,793.0
+Marsa Matrouh,Groundwater,Nile season,2015,
+North Sinai,Groundwater,Nile season,2015,10.0
+South Sinai,Groundwater,Nile season,2015,0.0
+Giza,Groundwater,Nile season,2015,111.0
+Luxor,Surface_Water,Nile season,2016,33970.0
+Fayoum,Surface_Water,Nile season,2016,182784.0
+Kafr El Sheikh,Surface_Water,Nile season,2016,13384.0
+Bani Suef,Surface_Water,Nile season,2016,152809.0
+Port Said,Surface_Water,Nile season,2016,
+Damietta,Surface_Water,Nile season,2016,510.0
+Ismailia,Surface_Water,Nile season,2016,6984.0
+Monufia,Surface_Water,Nile season,2016,59933.0
+Sohag,Surface_Water,Nile season,2016,618.0
+Minya,Surface_Water,Nile season,2016,149191.0
+Suez,Surface_Water,Nile season,2016,3971.0
+Qena,Surface_Water,Nile season,2016,25138.0
+Sharqiya,Surface_Water,Nile season,2016,40874.0
+Asyut,Surface_Water,Nile season,2016,14727.0
+Aswan,Surface_Water,Nile season,2016,19856.0
+Beheira,Surface_Water,Nile season,2016,182049.0
+Dakahlia,Surface_Water,Nile season,2016,60815.0
+Qalyoubia,Surface_Water,Nile season,2016,3808.0
+Giza,Surface_Water,Nile season,2016,149993.0
+Gharbiya,Surface_Water,Nile season,2016,27598.0
+Cairo,Surface_Water,Nile season,2016,160.0
+Alexandria,Surface_Water,Nile season,2016,21569.0
+New Vally,Groundwater,Nile season,2016,830.0
+Marsa Matrouh,Groundwater,Nile season,2016,
+North Sinai,Groundwater,Nile season,2016,6.0
+South Sinai,Groundwater,Nile season,2016,0.0
+Giza,Groundwater,Nile season,2016,219.0
+Luxor,Surface_Water,Nile season,2017,27112.0
+Fayoum,Surface_Water,Nile season,2017,152681.0
+Kafr El Sheikh,Surface_Water,Nile season,2017,13065.0
+Bani Suef,Surface_Water,Nile season,2017,122869.0
+Port Said,Surface_Water,Nile season,2017,
+Damietta,Surface_Water,Nile season,2017,499.0
+Ismailia,Surface_Water,Nile season,2017,4035.0
+Monufia,Surface_Water,Nile season,2017,45820.0
+Sohag,Surface_Water,Nile season,2017,120.0
+Minya,Surface_Water,Nile season,2017,129034.0
+Suez,Surface_Water,Nile season,2017,3981.0
+Qena,Surface_Water,Nile season,2017,19943.0
+Sharqiya,Surface_Water,Nile season,2017,26582.0
+Asyut,Surface_Water,Nile season,2017,10741.0
+Aswan,Surface_Water,Nile season,2017,13739.0
+Beheira,Surface_Water,Nile season,2017,161737.0
+Dakahlia,Surface_Water,Nile season,2017,54355.0
+Qalyoubia,Surface_Water,Nile season,2017,1205.0
+Giza,Surface_Water,Nile season,2017,134772.0
+Gharbiya,Surface_Water,Nile season,2017,25101.0
+Cairo,Surface_Water,Nile season,2017,473.0
+Alexandria,Surface_Water,Nile season,2017,22168.0
+New Vally,Groundwater,Nile season,2017,1094.0
+Marsa Matrouh,Groundwater,Nile season,2017,
+North Sinai,Groundwater,Nile season,2017,4.0
+South Sinai,Groundwater,Nile season,2017,0.0
+Giza,Groundwater,Nile season,2017,175.0
+Luxor,Surface_Water,Nile season,2018,22593.0
+Fayoum,Surface_Water,Nile season,2018,119065.0
+Kafr El Sheikh,Surface_Water,Nile season,2018,9461.0
+Bani Suef,Surface_Water,Nile season,2018,93656.0
+Port Said,Surface_Water,Nile season,2018,
+Damietta,Surface_Water,Nile season,2018,3942.0
+Ismailia,Surface_Water,Nile season,2018,4690.0
+Monufia,Surface_Water,Nile season,2018,31375.0
+Sohag,Surface_Water,Nile season,2018,810.0
+Minya,Surface_Water,Nile season,2018,17816.0
+Suez,Surface_Water,Nile season,2018,3292.0
+Qena,Surface_Water,Nile season,2018,14279.0
+Sharqiya,Surface_Water,Nile season,2018,18605.0
+Asyut,Surface_Water,Nile season,2018,4019.0
+Aswan,Surface_Water,Nile season,2018,10520.0
+Beheira,Surface_Water,Nile season,2018,112099.0
+Dakahlia,Surface_Water,Nile season,2018,40352.0
+Qalyoubia,Surface_Water,Nile season,2018,893.0
+Giza,Surface_Water,Nile season,2018,112151.0
+Gharbiya,Surface_Water,Nile season,2018,17529.0
+Cairo,Surface_Water,Nile season,2018,366.0
+Alexandria,Surface_Water,Nile season,2018,2858.0
+New Vally,Groundwater,Nile season,2018,950.0
+Marsa Matrouh,Groundwater,Nile season,2018,
+North Sinai,Groundwater,Nile season,2018,5.0
+South Sinai,Groundwater,Nile season,2018,0.0
+Giza,Groundwater,Nile season,2018,18.0
+Luxor,Surface_Water,Nile season,2019,14648.0
+Fayoum,Surface_Water,Nile season,2019,39432.0
+Kafr El Sheikh,Surface_Water,Nile season,2019,
+Bani Suef,Surface_Water,Nile season,2019,182833.0
+Port Said,Surface_Water,Nile season,2019,
+Damietta,Surface_Water,Nile season,2019,1949.0
+Ismailia,Surface_Water,Nile season,2019,846.0
+Monufia,Surface_Water,Nile season,2019,16249.0
+Sohag,Surface_Water,Nile season,2019,
+Minya,Surface_Water,Nile season,2019,78669.0
+Suez,Surface_Water,Nile season,2019,922.0
+Qena,Surface_Water,Nile season,2019,24271.0
+Sharqiya,Surface_Water,Nile season,2019,9472.0
+Asyut,Surface_Water,Nile season,2019,6890.0
+Aswan,Surface_Water,Nile season,2019,7001.0
+Beheira,Surface_Water,Nile season,2019,30533.0
+Dakahlia,Surface_Water,Nile season,2019,66450.0
+Qalyoubia,Surface_Water,Nile season,2019,191.0
+Giza,Surface_Water,Nile season,2019,66263.0
+Gharbiya,Surface_Water,Nile season,2019,49651.0
+Cairo,Surface_Water,Nile season,2019,443.0
+Alexandria,Surface_Water,Nile season,2019,12576.0
+New Vally,Groundwater,Nile season,2019,383.0
+Marsa Matrouh,Groundwater,Nile season,2019,
+North Sinai,Groundwater,Nile season,2019,3.0
+South Sinai,Groundwater,Nile season,2019,0.0
+Giza,Groundwater,Nile season,2019,443.0
+Luxor,Surface_Water,Nile season,2020,11930.0
+Fayoum,Surface_Water,Nile season,2020,56184.0
+Kafr El Sheikh,Surface_Water,Nile season,2020,0.0
+Bani Suef,Surface_Water,Nile season,2020,43843.0
+Port Said,Surface_Water,Nile season,2020,0.0
+Damietta,Surface_Water,Nile season,2020,0.0
+Ismailia,Surface_Water,Nile season,2020,155.0
+Monufia,Surface_Water,Nile season,2020,6183.0
+Sohag,Surface_Water,Nile season,2020,0.0
+Minya,Surface_Water,Nile season,2020,103677.0
+Suez,Surface_Water,Nile season,2020,1934.0
+Qena,Surface_Water,Nile season,2020,24677.0
+Sharqiya,Surface_Water,Nile season,2020,1387.0
+Asyut,Surface_Water,Nile season,2020,7236.0
+Aswan,Surface_Water,Nile season,2020,0.0
+Beheira,Surface_Water,Nile season,2020,24463.0
+Dakahlia,Surface_Water,Nile season,2020,84431.0
+Qalyoubia,Surface_Water,Nile season,2020,115.0
+Giza,Surface_Water,Nile season,2020,20097.0
+Gharbiya,Surface_Water,Nile season,2020,5034.0
+Cairo,Surface_Water,Nile season,2020,0.0
+Alexandria,Surface_Water,Nile season,2020,4565.0
+New Vally,Groundwater,Nile season,2020,744.0
+Marsa Matrouh,Groundwater,Nile season,2020,
+North Sinai,Groundwater,Nile season,2020,5.0
+South Sinai,Groundwater,Nile season,2020,0.0
+Giza,Groundwater,Nile season,2020,111.0
+Luxor,Surface_Water,Nile season,2021,7335.0
+Fayoum,Surface_Water,Nile season,2021,21723.0
+Kafr El Sheikh,Surface_Water,Nile season,2021,0.0
+Bani Suef,Surface_Water,Nile season,2021,98304.0
+Port Said,Surface_Water,Nile season,2021,0.0
+Damietta,Surface_Water,Nile season,2021,0.0
+Ismailia,Surface_Water,Nile season,2021,0.0
+Monufia,Surface_Water,Nile season,2021,7684.0
+Sohag,Surface_Water,Nile season,2021,0.0
+Minya,Surface_Water,Nile season,2021,24273.0
+Suez,Surface_Water,Nile season,2021,1737.0
+Qena,Surface_Water,Nile season,2021,16365.0
+Sharqiya,Surface_Water,Nile season,2021,1306.0
+Asyut,Surface_Water,Nile season,2021,6858.0
+Aswan,Surface_Water,Nile season,2021,0.0
+Beheira,Surface_Water,Nile season,2021,29257.0
+Dakahlia,Surface_Water,Nile season,2021,108514.0
+Qalyoubia,Surface_Water,Nile season,2021,294.0
+Giza,Surface_Water,Nile season,2021,56290.0
+Gharbiya,Surface_Water,Nile season,2021,16171.0
+Cairo,Surface_Water,Nile season,2021,0.0
+Alexandria,Surface_Water,Nile season,2021,8611.0
+New Vally,Groundwater,Nile season,2021,1091.0
+Marsa Matrouh,Groundwater,Nile season,2021,
+North Sinai,Groundwater,Nile season,2021,2.0
+South Sinai,Groundwater,Nile season,2021,0.0
+Giza,Groundwater,Nile season,2021,31.0
+Luxor,Surface_Water,Nile season,2022,6748.0
+Fayoum,Surface_Water,Nile season,2022,8739.0
+Kafr El Sheikh,Surface_Water,Nile season,2022,0.0
+Bani Suef,Surface_Water,Nile season,2022,144417.0
+Port Said,Surface_Water,Nile season,2022,0.0
+Damietta,Surface_Water,Nile season,2022,0.0
+Ismailia,Surface_Water,Nile season,2022,0.0
+Monufia,Surface_Water,Nile season,2022,2407.0
+Sohag,Surface_Water,Nile season,2022,0.0
+Minya,Surface_Water,Nile season,2022,106967.0
+Suez,Surface_Water,Nile season,2022,0.0
+Qena,Surface_Water,Nile season,2022,16489.0
+Sharqiya,Surface_Water,Nile season,2022,52214.0
+Asyut,Surface_Water,Nile season,2022,3643.0
+Aswan,Surface_Water,Nile season,2022,42700.0
+Beheira,Surface_Water,Nile season,2022,1542.0
+Dakahlia,Surface_Water,Nile season,2022,50595.0
+Qalyoubia,Surface_Water,Nile season,2022,37.0
+Giza,Surface_Water,Nile season,2022,2701.0
+Gharbiya,Surface_Water,Nile season,2022,23108.0
+Cairo,Surface_Water,Nile season,2022,0.0
+Alexandria,Surface_Water,Nile season,2022,3687.0
+New Vally,Groundwater,Nile season,2022,238.0
+Marsa Matrouh,Groundwater,Nile season,2022,4.0
+North Sinai,Groundwater,Nile season,2022,2.0
+South Sinai,Groundwater,Nile season,2022,0.0
+Giza,Groundwater,Nile season,2022,65.0
+Luxor,Surface_Water,Nile season,2023,2451.0
+Fayoum,Surface_Water,Nile season,2023,7439.0
+Kafr El Sheikh,Surface_Water,Nile season,2023,153.0
+Bani Suef,Surface_Water,Nile season,2023,94030.0
+Port Said,Surface_Water,Nile season,2023,0.0
+Damietta,Surface_Water,Nile season,2023,0.0
+Ismailia,Surface_Water,Nile season,2023,2241.0
+Monufia,Surface_Water,Nile season,2023,589.0
+Sohag,Surface_Water,Nile season,2023,0.0
+Minya,Surface_Water,Nile season,2023,115994.0
+Suez,Surface_Water,Nile season,2023,0.0
+Qena,Surface_Water,Nile season,2023,28047.0
+Sharqiya,Surface_Water,Nile season,2023,7503.0
+Asyut,Surface_Water,Nile season,2023,17699.0
+Aswan,Surface_Water,Nile season,2023,0.0
+Beheira,Surface_Water,Nile season,2023,6384.0
+Dakahlia,Surface_Water,Nile season,2023,37906.0
+Qalyoubia,Surface_Water,Nile season,2023,690.0
+Giza,Surface_Water,Nile season,2023,3124.0
+Gharbiya,Surface_Water,Nile season,2023,13110.0
+Cairo,Surface_Water,Nile season,2023,0.0
+Alexandria,Surface_Water,Nile season,2023,0.0
+New Vally,Groundwater,Nile season,2023,228.0
+Marsa Matrouh,Groundwater,Nile season,2023,5.0
+North Sinai,Groundwater,Nile season,2023,2.0
+South Sinai,Groundwater,Nile season,2023,0.0
+Giza,Groundwater,Nile season,2023,62.0
+Luxor,Surface_Water,Perennial,2011,55850.0
+Fayoum,Surface_Water,Perennial,2011,81708.0
+Kafr El Sheikh,Surface_Water,Perennial,2011,4493.0
+Bani Suef,Surface_Water,Perennial,2011,42591.0
+Port Said,Surface_Water,Perennial,2011,
+Damietta,Surface_Water,Perennial,2011,28162.0
+Ismailia,Surface_Water,Perennial,2011,270601.0
+Monufia,Surface_Water,Perennial,2011,62790.0
+Sohag,Surface_Water,Perennial,2011,23021.0
+Minya,Surface_Water,Perennial,2011,118321.0
+Suez,Surface_Water,Perennial,2011,11246.0
+Qena,Surface_Water,Perennial,2011,43965.0
+Sharqiya,Surface_Water,Perennial,2011,161247.0
+Asyut,Surface_Water,Perennial,2011,72763.0
+Aswan,Surface_Water,Perennial,2011,62583.0
+Beheira,Surface_Water,Perennial,2011,149995.0
+Dakahlia,Surface_Water,Perennial,2011,36285.0
+Qalyoubia,Surface_Water,Perennial,2011,55332.0
+Giza,Surface_Water,Perennial,2011,88895.0
+Gharbiya,Surface_Water,Perennial,2011,63096.0
+Cairo,Surface_Water,Perennial,2011,520.0
+Alexandria,Surface_Water,Perennial,2011,25279.0
+New Vally,Groundwater,Perennial,2011,6440.0
+Marsa Matrouh,Groundwater,Perennial,2011,97270.0
+North Sinai,Groundwater,Perennial,2011,26866.0
+South Sinai,Groundwater,Perennial,2011,419450.0
+Giza,Groundwater,Perennial,2011,1988.0
+Luxor,Surface_Water,Perennial,2012,29420.0
+Fayoum,Surface_Water,Perennial,2012,142286.0
+Kafr El Sheikh,Surface_Water,Perennial,2012,12940.0
+Bani Suef,Surface_Water,Perennial,2012,69521.0
+Port Said,Surface_Water,Perennial,2012,
+Damietta,Surface_Water,Perennial,2012,49593.0
+Ismailia,Surface_Water,Perennial,2012,302792.0
+Monufia,Surface_Water,Perennial,2012,95062.0
+Sohag,Surface_Water,Perennial,2012,41957.0
+Minya,Surface_Water,Perennial,2012,168798.0
+Suez,Surface_Water,Perennial,2012,16271.0
+Qena,Surface_Water,Perennial,2012,58383.0
+Sharqiya,Surface_Water,Perennial,2012,259183.0
+Asyut,Surface_Water,Perennial,2012,182731.0
+Aswan,Surface_Water,Perennial,2012,120493.0
+Beheira,Surface_Water,Perennial,2012,282370.0
+Dakahlia,Surface_Water,Perennial,2012,48798.0
+Qalyoubia,Surface_Water,Perennial,2012,93331.0
+Giza,Surface_Water,Perennial,2012,161118.0
+Gharbiya,Surface_Water,Perennial,2012,77582.0
+Cairo,Surface_Water,Perennial,2012,540.0
+Alexandria,Surface_Water,Perennial,2012,65505.0
+New Vally,Groundwater,Perennial,2012,10384.0
+Marsa Matrouh,Groundwater,Perennial,2012,82317.0
+North Sinai,Groundwater,Perennial,2012,81203.0
+South Sinai,Groundwater,Perennial,2012,1849093.0
+Giza,Groundwater,Perennial,2012,1939.0
+Luxor,Surface_Water,Perennial,2013,74360.0
+Fayoum,Surface_Water,Perennial,2013,118334.0
+Kafr El Sheikh,Surface_Water,Perennial,2013,29074.0
+Bani Suef,Surface_Water,Perennial,2013,88918.0
+Port Said,Surface_Water,Perennial,2013,2126.0
+Damietta,Surface_Water,Perennial,2013,39899.0
+Ismailia,Surface_Water,Perennial,2013,376393.0
+Monufia,Surface_Water,Perennial,2013,230180.0
+Sohag,Surface_Water,Perennial,2013,48176.0
+Minya,Surface_Water,Perennial,2013,176903.0
+Suez,Surface_Water,Perennial,2013,14071.0
+Qena,Surface_Water,Perennial,2013,62429.0
+Sharqiya,Surface_Water,Perennial,2013,408980.0
+Asyut,Surface_Water,Perennial,2013,159049.0
+Aswan,Surface_Water,Perennial,2013,87926.0
+Beheira,Surface_Water,Perennial,2013,501379.0
+Dakahlia,Surface_Water,Perennial,2013,70907.0
+Qalyoubia,Surface_Water,Perennial,2013,260192.0
+Giza,Surface_Water,Perennial,2013,167221.0
+Gharbiya,Surface_Water,Perennial,2013,143296.0
+Cairo,Surface_Water,Perennial,2013,450.0
+Alexandria,Surface_Water,Perennial,2013,40753.0
+New Vally,Groundwater,Perennial,2013,11132.0
+Marsa Matrouh,Groundwater,Perennial,2013,12244.0
+North Sinai,Groundwater,Perennial,2013,86475.0
+South Sinai,Groundwater,Perennial,2013,1009016.0
+Giza,Groundwater,Perennial,2013,13092.0
+Luxor,Surface_Water,Perennial,2014,13092.0
+Fayoum,Surface_Water,Perennial,2014,116624.0
+Kafr El Sheikh,Surface_Water,Perennial,2014,11505.0
+Bani Suef,Surface_Water,Perennial,2014,69904.0
+Port Said,Surface_Water,Perennial,2014,
+Damietta,Surface_Water,Perennial,2014,36506.0
+Ismailia,Surface_Water,Perennial,2014,324338.0
+Monufia,Surface_Water,Perennial,2014,88611.0
+Sohag,Surface_Water,Perennial,2014,41461.0
+Minya,Surface_Water,Perennial,2014,175557.0
+Suez,Surface_Water,Perennial,2014,24494.0
+Qena,Surface_Water,Perennial,2014,64379.0
+Sharqiya,Surface_Water,Perennial,2014,313278.0
+Asyut,Surface_Water,Perennial,2014,129338.0
+Aswan,Surface_Water,Perennial,2014,88602.0
+Beheira,Surface_Water,Perennial,2014,215420.0
+Dakahlia,Surface_Water,Perennial,2014,47375.0
+Qalyoubia,Surface_Water,Perennial,2014,65322.0
+Giza,Surface_Water,Perennial,2014,150160.0
+Gharbiya,Surface_Water,Perennial,2014,78179.0
+Cairo,Surface_Water,Perennial,2014,279.0
+Alexandria,Surface_Water,Perennial,2014,37365.0
+New Vally,Groundwater,Perennial,2014,
+Marsa Matrouh,Groundwater,Perennial,2014,
+North Sinai,Groundwater,Perennial,2014,
+South Sinai,Groundwater,Perennial,2014,
+Giza,Groundwater,Perennial,2014,
+Luxor,Surface_Water,Perennial,2015,76017.0
+Fayoum,Surface_Water,Perennial,2015,120116.0
+Kafr El Sheikh,Surface_Water,Perennial,2015,29674.0
+Bani Suef,Surface_Water,Perennial,2015,83298.0
+Port Said,Surface_Water,Perennial,2015,
+Damietta,Surface_Water,Perennial,2015,36346.0
+Ismailia,Surface_Water,Perennial,2015,383927.0
+Monufia,Surface_Water,Perennial,2015,220302.0
+Sohag,Surface_Water,Perennial,2015,51011.0
+Minya,Surface_Water,Perennial,2015,523465.0
+Suez,Surface_Water,Perennial,2015,28973.0
+Qena,Surface_Water,Perennial,2015,66637.0
+Sharqiya,Surface_Water,Perennial,2015,422515.0
+Asyut,Surface_Water,Perennial,2015,160877.0
+Aswan,Surface_Water,Perennial,2015,101664.0
+Beheira,Surface_Water,Perennial,2015,512447.0
+Dakahlia,Surface_Water,Perennial,2015,71897.0
+Qalyoubia,Surface_Water,Perennial,2015,249567.0
+Giza,Surface_Water,Perennial,2015,175808.0
+Gharbiya,Surface_Water,Perennial,2015,141505.0
+Cairo,Surface_Water,Perennial,2015,326.0
+Alexandria,Surface_Water,Perennial,2015,40042.0
+New Vally,Groundwater,Perennial,2015,11674.0
+Marsa Matrouh,Groundwater,Perennial,2015,123103.0
+North Sinai,Groundwater,Perennial,2015,82016.0
+South Sinai,Groundwater,Perennial,2015,1164969.0
+Giza,Groundwater,Perennial,2015,27644.0
+Luxor,Surface_Water,Perennial,2016,100738.0
+Fayoum,Surface_Water,Perennial,2016,166841.0
+Kafr El Sheikh,Surface_Water,Perennial,2016,34754.0
+Bani Suef,Surface_Water,Perennial,2016,109144.0
+Port Said,Surface_Water,Perennial,2016,
+Damietta,Surface_Water,Perennial,2016,53032.0
+Ismailia,Surface_Water,Perennial,2016,447369.0
+Monufia,Surface_Water,Perennial,2016,239687.0
+Sohag,Surface_Water,Perennial,2016,64986.0
+Minya,Surface_Water,Perennial,2016,248877.0
+Suez,Surface_Water,Perennial,2016,35258.0
+Qena,Surface_Water,Perennial,2016,84891.0
+Sharqiya,Surface_Water,Perennial,2016,464526.0
+Asyut,Surface_Water,Perennial,2016,221590.0
+Aswan,Surface_Water,Perennial,2016,139808.0
+Beheira,Surface_Water,Perennial,2016,596703.0
+Dakahlia,Surface_Water,Perennial,2016,77974.0
+Qalyoubia,Surface_Water,Perennial,2016,273871.0
+Giza,Surface_Water,Perennial,2016,234925.0
+Gharbiya,Surface_Water,Perennial,2016,164402.0
+Cairo,Surface_Water,Perennial,2016,386.0
+Alexandria,Surface_Water,Perennial,2016,42472.0
+New Vally,Groundwater,Perennial,2016,13092.0
+Marsa Matrouh,Groundwater,Perennial,2016,123104.0
+North Sinai,Groundwater,Perennial,2016,80660.0
+South Sinai,Groundwater,Perennial,2016,1285216.0
+Giza,Groundwater,Perennial,2016,27381.0
+Luxor,Surface_Water,Perennial,2017,46157.0
+Fayoum,Surface_Water,Perennial,2017,162378.0
+Kafr El Sheikh,Surface_Water,Perennial,2017,34260.0
+Bani Suef,Surface_Water,Perennial,2017,106634.0
+Port Said,Surface_Water,Perennial,2017,2224.0
+Damietta,Surface_Water,Perennial,2017,52759.0
+Ismailia,Surface_Water,Perennial,2017,442590.0
+Monufia,Surface_Water,Perennial,2017,235200.0
+Sohag,Surface_Water,Perennial,2017,70168.0
+Minya,Surface_Water,Perennial,2017,246791.0
+Suez,Surface_Water,Perennial,2017,38552.0
+Qena,Surface_Water,Perennial,2017,89322.0
+Sharqiya,Surface_Water,Perennial,2017,485365.0
+Asyut,Surface_Water,Perennial,2017,230775.0
+Aswan,Surface_Water,Perennial,2017,208866.0
+Beheira,Surface_Water,Perennial,2017,592984.0
+Dakahlia,Surface_Water,Perennial,2017,85432.0
+Qalyoubia,Surface_Water,Perennial,2017,256800.0
+Giza,Surface_Water,Perennial,2017,218966.0
+Gharbiya,Surface_Water,Perennial,2017,164209.0
+Cairo,Surface_Water,Perennial,2017,346.0
+Alexandria,Surface_Water,Perennial,2017,44313.0
+New Vally,Groundwater,Perennial,2017,16450.0
+Marsa Matrouh,Groundwater,Perennial,2017,125978.0
+North Sinai,Groundwater,Perennial,2017,55454.0
+South Sinai,Groundwater,Perennial,2017,15291.0
+Giza,Groundwater,Perennial,2017,19213.0
+Luxor,Surface_Water,Perennial,2018,84052.0
+Fayoum,Surface_Water,Perennial,2018,150341.0
+Kafr El Sheikh,Surface_Water,Perennial,2018,34473.0
+Bani Suef,Surface_Water,Perennial,2018,96668.0
+Port Said,Surface_Water,Perennial,2018,2197.0
+Damietta,Surface_Water,Perennial,2018,54222.0
+Ismailia,Surface_Water,Perennial,2018,436930.0
+Monufia,Surface_Water,Perennial,2018,226577.0
+Sohag,Surface_Water,Perennial,2018,55835.0
+Minya,Surface_Water,Perennial,2018,223149.0
+Suez,Surface_Water,Perennial,2018,38237.0
+Qena,Surface_Water,Perennial,2018,69646.0
+Sharqiya,Surface_Water,Perennial,2018,742648.0
+Asyut,Surface_Water,Perennial,2018,263146.0
+Aswan,Surface_Water,Perennial,2018,124671.0
+Beheira,Surface_Water,Perennial,2018,576753.0
+Dakahlia,Surface_Water,Perennial,2018,79031.0
+Qalyoubia,Surface_Water,Perennial,2018,244199.0
+Giza,Surface_Water,Perennial,2018,190737.0
+Gharbiya,Surface_Water,Perennial,2018,160218.0
+Cairo,Surface_Water,Perennial,2018,346.0
+Alexandria,Surface_Water,Perennial,2018,37176.0
+New Vally,Groundwater,Perennial,2018,16445.0
+Marsa Matrouh,Groundwater,Perennial,2018,127993.0
+North Sinai,Groundwater,Perennial,2018,38425.0
+South Sinai,Groundwater,Perennial,2018,17207.0
+Giza,Groundwater,Perennial,2018,18350.0
+Luxor,Surface_Water,Perennial,2019,84208.0
+Fayoum,Surface_Water,Perennial,2019,151697.0
+Kafr El Sheikh,Surface_Water,Perennial,2019,33285.0
+Bani Suef,Surface_Water,Perennial,2019,90617.0
+Port Said,Surface_Water,Perennial,2019,2200.0
+Damietta,Surface_Water,Perennial,2019,54307.0
+Ismailia,Surface_Water,Perennial,2019,409335.0
+Monufia,Surface_Water,Perennial,2019,226820.0
+Sohag,Surface_Water,Perennial,2019,56033.0
+Minya,Surface_Water,Perennial,2019,215072.0
+Suez,Surface_Water,Perennial,2019,38348.0
+Qena,Surface_Water,Perennial,2019,69522.0
+Sharqiya,Surface_Water,Perennial,2019,437389.0
+Asyut,Surface_Water,Perennial,2019,268131.0
+Aswan,Surface_Water,Perennial,2019,124802.0
+Beheira,Surface_Water,Perennial,2019,579821.0
+Dakahlia,Surface_Water,Perennial,2019,97924.0
+Qalyoubia,Surface_Water,Perennial,2019,241479.0
+Giza,Surface_Water,Perennial,2019,191005.0
+Gharbiya,Surface_Water,Perennial,2019,161010.0
+Cairo,Surface_Water,Perennial,2019,323.0
+Alexandria,Surface_Water,Perennial,2019,46613.0
+New Vally,Groundwater,Perennial,2019,15172.0
+Marsa Matrouh,Groundwater,Perennial,2019,134869.0
+North Sinai,Groundwater,Perennial,2019,18181.0
+South Sinai,Groundwater,Perennial,2019,20407.0
+Giza,Groundwater,Perennial,2019,21751.0
+Luxor,Surface_Water,Perennial,2020,177404.0
+Fayoum,Surface_Water,Perennial,2020,173783.0
+Kafr El Sheikh,Surface_Water,Perennial,2020,33266.0
+Bani Suef,Surface_Water,Perennial,2020,99916.0
+Port Said,Surface_Water,Perennial,2020,0.0
+Damietta,Surface_Water,Perennial,2020,54333.0
+Ismailia,Surface_Water,Perennial,2020,405941.0
+Monufia,Surface_Water,Perennial,2020,212102.0
+Sohag,Surface_Water,Perennial,2020,59077.0
+Minya,Surface_Water,Perennial,2020,216895.0
+Suez,Surface_Water,Perennial,2020,38200.0
+Qena,Surface_Water,Perennial,2020,70950.0
+Sharqiya,Surface_Water,Perennial,2020,436574.0
+Asyut,Surface_Water,Perennial,2020,242502.0
+Aswan,Surface_Water,Perennial,2020,43013.0
+Beheira,Surface_Water,Perennial,2020,575820.0
+Dakahlia,Surface_Water,Perennial,2020,78555.0
+Qalyoubia,Surface_Water,Perennial,2020,238037.0
+Giza,Surface_Water,Perennial,2020,207745.0
+Gharbiya,Surface_Water,Perennial,2020,162370.0
+Cairo,Surface_Water,Perennial,2020,304.0
+Alexandria,Surface_Water,Perennial,2020,47159.0
+New Vally,Groundwater,Perennial,2020,28663.0
+Marsa Matrouh,Groundwater,Perennial,2020,136131.0
+North Sinai,Groundwater,Perennial,2020,25551.0
+South Sinai,Groundwater,Perennial,2020,21826.0
+Giza,Groundwater,Perennial,2020,11585.0
+Luxor,Surface_Water,Perennial,2021,74959.0
+Fayoum,Surface_Water,Perennial,2021,141284.0
+Kafr El Sheikh,Surface_Water,Perennial,2021,32811.0
+Bani Suef,Surface_Water,Perennial,2021,79360.0
+Port Said,Surface_Water,Perennial,2021,2192.0
+Damietta,Surface_Water,Perennial,2021,50504.0
+Ismailia,Surface_Water,Perennial,2021,388957.0
+Monufia,Surface_Water,Perennial,2021,208348.0
+Sohag,Surface_Water,Perennial,2021,49435.0
+Minya,Surface_Water,Perennial,2021,184208.0
+Suez,Surface_Water,Perennial,2021,38090.0
+Qena,Surface_Water,Perennial,2021,57994.0
+Sharqiya,Surface_Water,Perennial,2021,419813.0
+Asyut,Surface_Water,Perennial,2021,184040.0
+Aswan,Surface_Water,Perennial,2021,104657.0
+Beheira,Surface_Water,Perennial,2021,528342.0
+Dakahlia,Surface_Water,Perennial,2021,68331.0
+Qalyoubia,Surface_Water,Perennial,2021,236779.0
+Giza,Surface_Water,Perennial,2021,182740.0
+Gharbiya,Surface_Water,Perennial,2021,155052.0
+Cairo,Surface_Water,Perennial,2021,284.0
+Alexandria,Surface_Water,Perennial,2021,39202.0
+New Vally,Groundwater,Perennial,2021,28661.0
+Marsa Matrouh,Groundwater,Perennial,2021,143075.0
+North Sinai,Groundwater,Perennial,2021,19019.0
+South Sinai,Groundwater,Perennial,2021,35298.0
+Giza,Groundwater,Perennial,2021,11585.0
+Luxor,Surface_Water,Perennial,2022,74967.0
+Fayoum,Surface_Water,Perennial,2022,141491.0
+Kafr El Sheikh,Surface_Water,Perennial,2022,33121.0
+Bani Suef,Surface_Water,Perennial,2022,79423.0
+Port Said,Surface_Water,Perennial,2022,2192.0
+Damietta,Surface_Water,Perennial,2022,50630.0
+Ismailia,Surface_Water,Perennial,2022,389652.0
+Monufia,Surface_Water,Perennial,2022,204857.0
+Sohag,Surface_Water,Perennial,2022,48648.0
+Minya,Surface_Water,Perennial,2022,186569.0
+Suez,Surface_Water,Perennial,2022,38097.0
+Qena,Surface_Water,Perennial,2022,54817.0
+Sharqiya,Surface_Water,Perennial,2022,431326.0
+Asyut,Surface_Water,Perennial,2022,198440.0
+Aswan,Surface_Water,Perennial,2022,104305.0
+Beheira,Surface_Water,Perennial,2022,532324.0
+Dakahlia,Surface_Water,Perennial,2022,67121.0
+Qalyoubia,Surface_Water,Perennial,2022,236747.0
+Giza,Surface_Water,Perennial,2022,179411.0
+Gharbiya,Surface_Water,Perennial,2022,153168.0
+Cairo,Surface_Water,Perennial,2022,284.0
+Alexandria,Surface_Water,Perennial,2022,40488.0
+New Vally,Groundwater,Perennial,2022,28662.0
+Marsa Matrouh,Groundwater,Perennial,2022,148995.0
+North Sinai,Groundwater,Perennial,2022,23991.0
+South Sinai,Groundwater,Perennial,2022,35298.0
+Giza,Groundwater,Perennial,2022,23026.0
+Luxor,Surface_Water,Perennial,2023,75347.0
+Fayoum,Surface_Water,Perennial,2023,134133.0
+Kafr El Sheikh,Surface_Water,Perennial,2023,29648.0
+Bani Suef,Surface_Water,Perennial,2023,68191.0
+Port Said,Surface_Water,Perennial,2023,1768.0
+Damietta,Surface_Water,Perennial,2023,43970.0
+Ismailia,Surface_Water,Perennial,2023,365972.0
+Monufia,Surface_Water,Perennial,2023,173480.0
+Sohag,Surface_Water,Perennial,2023,38151.0
+Minya,Surface_Water,Perennial,2023,167267.0
+Suez,Surface_Water,Perennial,2023,40155.0
+Qena,Surface_Water,Perennial,2023,51747.0
+Sharqiya,Surface_Water,Perennial,2023,545983.0
+Asyut,Surface_Water,Perennial,2023,145828.0
+Aswan,Surface_Water,Perennial,2023,100844.0
+Beheira,Surface_Water,Perennial,2023,515762.0
+Dakahlia,Surface_Water,Perennial,2023,77692.0
+Qalyoubia,Surface_Water,Perennial,2023,231228.0
+Giza,Surface_Water,Perennial,2023,156948.0
+Gharbiya,Surface_Water,Perennial,2023,145199.0
+Cairo,Surface_Water,Perennial,2023,271.0
+Alexandria,Surface_Water,Perennial,2023,40119.0
+New Vally,Groundwater,Perennial,2023,36417.0
+Marsa Matrouh,Groundwater,Perennial,2023,160069.0
+North Sinai,Groundwater,Perennial,2023,20331.0
+South Sinai,Groundwater,Perennial,2023,30481.0
+Giza,Groundwater,Perennial,2023,23026.0

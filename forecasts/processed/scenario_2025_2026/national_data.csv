@@ -1,0 +1,16 @@
+year,Cropped Area,Cultivated Area,Total Agricultural Water Use,Irrigation Water Used at Field Level,Total Agro-Food Exports,Total Agro-Food Imports,record_origin,scenario_method
+2012,15406930.0,8641100.0,62.1,33.5,4.88,15.6,observed,source record
+2013,15482541.0,8942218.0,62.35,37.8,5.15,14.3,observed,source record
+2014,15574696.0,8802222.0,62.35,38.3,5.28,15.45,observed,source record
+2015,15585862.0,9049045.0,62.15,36.75,4.95,13.8,observed,source record
+2016,15691042.0,8996194.0,61.45,43.66,4.82,12.1,observed,source record
+2017,15846906.0,8959975.0,61.65,41.92,5.18,13.45,observed,source record
+2018,14573799.0,8687416.0,61.65,36.5,5.52,15.6,observed,source record
+2019,15924179.0,9049043.0,61.65,40.2,5.75,15.2,observed,source record
+2020,16112213.0,9276114.0,61.63,38.4,5.65,14.8,observed,source record
+2021,16105313.0,9320846.0,61.65,38.2,6.85,17.8,observed,source record
+2022,16585178.0,9652174.0,61.87,37.1,7.65,20.65,observed,source record
+2023,16772788.8,9794504.8,61.65,37.7,8.85,17.35,observed,source record
+2024,16946308.86,10054429.0,68.1,37.1,10.6,19.0,observed,source record
+2025,17154832.825,10255472.6667,68.1733,36.5,11.6,19.85,scenario_estimate,recent robust trend with deterministic variation
+2026,17384075.1478,10464720.7474,68.2795,35.9482,12.5912,20.6764,scenario_estimate,recent robust trend with deterministic variation

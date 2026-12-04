@@ -1,0 +1,495 @@
+crop,year,imports,exports,imports_value,exports_value,crop_normalized,record_origin,scenario_method
+Apple,2013,578425.0,20.0,3039474.0,202.0,Apple,observed,source record
+Apple,2014,342051.0,781.0,2215003.0,5346.0,Apple,observed,source record
+Apple,2015,425516.0,0.0,3434710.0,3440.0,Apple,observed,source record
+Apple,2016,289055.0,149.0,3593586.0,1674.0,Apple,observed,source record
+Apple,2017,310496.0,1518.0,3883399.0,52695.0,Apple,observed,source record
+Apple,2018,435324.0,0.0,4077055.0,2441.0,Apple,observed,source record
+Apple,2019,442850.0,2770.0,6845787.0,17713.0,Apple,observed,source record
+Apple,2020,285292.0,1118.0,5280683.0,6740.0,Apple,observed,source record
+Apple,2021,429519.0,2505.0,6592355.0,8473.0,Apple,observed,source record
+Apple,2022,152862.0,1643.0,7520225.0,9786.0,Apple,observed,source record
+Apple,2023,184513.0,413.0,6853445.0,2827.0,Apple,observed,source record
+Apple,2025,55261.1435,148.267,7956667.0076,2979.0554,Apple,scenario_estimate,recent robust trend with deterministic variation
+Apple,2026,2.7934,16.3011,8497277.0227,3051.5661,Apple,scenario_estimate,recent robust trend with deterministic variation
+Apricot,2013,3208.0,1080.0,30505.0,9744.0,Apricot,observed,source record
+Apricot,2014,414.0,586.0,2903.0,5689.0,Apricot,observed,source record
+Apricot,2015,2312.0,64.0,18910.0,653.0,Apricot,observed,source record
+Apricot,2016,1301.0,179.0,18716.0,3065.0,Apricot,observed,source record
+Apricot,2017,949.0,99.0,20303.0,2680.0,Apricot,observed,source record
+Apricot,2018,1481.0,123.0,38971.0,558.0,Apricot,observed,source record
+Apricot,2019,25948.0,780.0,687716.0,7474.0,Apricot,observed,source record
+Apricot,2020,16275.0,627.0,544894.0,4507.0,Apricot,observed,source record
+Apricot,2021,2705.0,138.0,61310.0,1001.0,Apricot,observed,source record
+Apricot,2022,6056.0,182.0,94858.0,4785.0,Apricot,observed,source record
+Apricot,2023,118.0,332.0,47687.0,8435.0,Apricot,observed,source record
+Apricot,2025,2.6719,341.7516,37.1921,10544.6179,Apricot,scenario_estimate,recent robust trend with deterministic variation
+Apricot,2026,2.7934,346.2548,38.8826,11593.6037,Apricot,scenario_estimate,recent robust trend with deterministic variation
+Bananas,2013,44011.0,19340.0,309768.0,123918.0,Bananas,observed,source record
+Bananas,2014,11335.0,15325.0,99867.0,106127.0,Bananas,observed,source record
+Bananas,2015,34207.0,6866.0,418518.0,40665.0,Bananas,observed,source record
+Bananas,2016,24696.0,10752.0,123901.0,87526.0,Bananas,observed,source record
+Bananas,2017,4938.0,30300.0,42281.0,351382.0,Bananas,observed,source record
+Bananas,2018,7332.0,42188.0,68482.0,407038.0,Bananas,observed,source record
+Bananas,2019,12423.0,24509.0,95156.0,212543.0,Bananas,observed,source record
+Bananas,2020,11502.0,7366.0,118621.0,49946.0,Bananas,observed,source record
+Bananas,2021,12611.0,3956.0,129326.0,28014.0,Bananas,observed,source record
+Bananas,2022,1428.0,3047.0,64914.0,27331.0,Bananas,observed,source record
+Bananas,2023,3038.0,11133.0,67218.0,214900.0,Bananas,observed,source record
+Bananas,2025,1194.7948,13.3117,66653.2798,137820.2927,Bananas,scenario_estimate,recent robust trend with deterministic variation
+Bananas,2026,271.3844,13.9167,66282.2394,98943.6781,Bananas,scenario_estimate,recent robust trend with deterministic variation
+Barley,2013,26713.0,21105.0,140497.0,90569.0,Barley,observed,source record
+Barley,2014,1621.0,11092.0,9309.0,48797.0,Barley,observed,source record
+Barley,2015,29116.0,10563.0,51790.0,51695.0,Barley,observed,source record
+Barley,2016,34452.0,9380.0,57065.0,44941.0,Barley,observed,source record
+Barley,2017,30077.0,13675.0,110766.0,108254.0,Barley,observed,source record
+Barley,2018,4899.0,99.0,36391.0,692.0,Barley,observed,source record
+Barley,2019,8202.0,3.0,35621.0,17.0,Barley,observed,source record
+Barley,2020,8125.0,4826.0,2257.0,43245.0,Barley,observed,source record
+Barley,2021,13227.0,0.0,65492.0,0.0,Barley,observed,source record
+Barley,2022,10009.0,8722.0,32366.0,96773.0,Barley,observed,source record
+Barley,2023,14238.0,8233.0,427246.0,160702.0,Barley,observed,source record
+Barley,2025,17451.0551,12134.3582,457414.9664,224556.4904,Barley,scenario_estimate,recent robust trend with deterministic variation
+Barley,2026,19038.1654,14093.0747,472946.3992,256259.4713,Barley,scenario_estimate,recent robust trend with deterministic variation
+Beans,2013,425294.0,15420.0,5443143.0,77127.0,Beans,observed,source record
+Beans,2014,280454.0,17829.0,2187034.0,112862.0,Beans,observed,source record
+Beans,2015,278522.0,12287.0,2169974.0,89578.0,Beans,observed,source record
+Beans,2016,484426.0,35728.0,2893600.0,242352.0,Beans,observed,source record
+Beans,2017,437644.0,54861.0,3955855.0,462628.0,Beans,observed,source record
+Beans,2018,849754.0,32872.0,4622837.0,299991.0,Beans,observed,source record
+Beans,2019,891976.0,29323.0,5464916.0,324517.0,Beans,observed,source record
+Beans,2020,618427.0,19793.0,4314050.0,250025.0,Beans,observed,source record
+Beans,2021,449177.0,51703.0,4111731.0,335262.0,Beans,observed,source record
+Beans,2022,540465.0,69750.0,6126176.0,65779.0,Beans,observed,source record
+Beans,2023,662371.0,53531.0,10146377.0,1222040.0,Beans,observed,source record
+Beans,2025,547775.1598,66025.4483,11843025.7869,1244505.0584,Beans,scenario_estimate,recent robust trend with deterministic variation
+Beans,2026,490787.2293,72183.345,12710086.3608,1254164.1751,Beans,scenario_estimate,recent robust trend with deterministic variation
+Cabbage,2013,236.0,3524.0,2356.0,14829.0,Cabbage,observed,source record
+Cabbage,2014,54.0,1789.0,5.0,9005.0,Cabbage,observed,source record
+Cabbage,2015,0.0,3686.0,0.0,18766.0,Cabbage,observed,source record
+Cabbage,2016,17.0,4534.0,62.0,22367.0,Cabbage,observed,source record
+Cabbage,2017,0.0,5965.0,0.0,27486.0,Cabbage,observed,source record
+Cabbage,2018,0.0,2409.0,0.0,22949.0,Cabbage,observed,source record
+Cabbage,2019,0.0,2820.0,0.0,19219.0,Cabbage,observed,source record
+Cabbage,2020,0.0,2157.0,0.0,14421.0,Cabbage,observed,source record
+Cabbage,2021,3.0,3835.0,157.0,18137.0,Cabbage,observed,source record
+Cabbage,2022,0.0,3609.0,0.0,41019.0,Cabbage,observed,source record
+Cabbage,2023,0.0,4362.0,0.0,83939.0,Cabbage,observed,source record
+Cabbage,2025,2.6719,5139.5667,37.1921,98445.0778,Cabbage,scenario_estimate,recent robust trend with deterministic variation
+Cabbage,2026,2.7934,5522.9001,38.8826,105657.2335,Cabbage,scenario_estimate,recent robust trend with deterministic variation
+Cauliflower,2013,0.0,2702.0,0.0,15438.0,Cauliflower,observed,source record
+Cauliflower,2014,0.0,1025.0,0.0,6197.0,Cauliflower,observed,source record
+Cauliflower,2015,0.0,981.0,0.0,6642.0,Cauliflower,observed,source record
+Cauliflower,2016,0.0,1805.0,0.0,12576.0,Cauliflower,observed,source record
+Cauliflower,2017,0.0,4115.0,0.0,38414.0,Cauliflower,observed,source record
+Cauliflower,2018,0.0,6270.0,0.0,70911.0,Cauliflower,observed,source record
+Cauliflower,2019,0.0,6731.0,0.0,80335.0,Cauliflower,observed,source record
+Cauliflower,2020,0.0,4252.0,0.0,45195.0,Cauliflower,observed,source record
+Cauliflower,2021,1.0,15418.0,93.0,67207.0,Cauliflower,observed,source record
+Cauliflower,2022,0.0,12216.0,0.0,40023.0,Cauliflower,observed,source record
+Cauliflower,2023,0.0,11669.0,0.0,292521.0,Cauliflower,observed,source record
+Cauliflower,2025,2.6719,14130.8503,37.1921,289722.5289,Cauliflower,scenario_estimate,recent robust trend with deterministic variation
+Cauliflower,2026,2.7934,15351.051,38.8826,287829.5868,Cauliflower,scenario_estimate,recent robust trend with deterministic variation
+Cucumber,2013,0.0,1239.0,0.0,10347.0,Cucumber,observed,source record
+Cucumber,2014,0.0,1431.0,0.0,10204.0,Cucumber,observed,source record
+Cucumber,2015,555.0,1633.0,4418.0,11902.0,Cucumber,observed,source record
+Cucumber,2016,515.0,1898.0,5371.0,16418.0,Cucumber,observed,source record
+Cucumber,2017,1429.0,2113.0,1128.0,16631.0,Cucumber,observed,source record
+Cucumber,2018,0.0,24329.0,0.0,9384.0,Cucumber,observed,source record
+Cucumber,2019,600.0,11805.0,11824.0,232630.0,Cucumber,observed,source record
+Cucumber,2020,0.0,11170.0,1.0,64356.0,Cucumber,observed,source record
+Cucumber,2021,18.0,5240.0,143.0,15244.0,Cucumber,observed,source record
+Cucumber,2022,0.0,24285.0,0.0,17635200.0,Cucumber,observed,source record
+Cucumber,2023,213.0,1722.0,5893.0,42063.0,Cucumber,observed,source record
+Cucumber,2025,220.9497,13.3117,5891.787,55099.2077,Cucumber,scenario_estimate,recent robust trend with deterministic variation
+Cucumber,2026,225.2718,13.9167,5887.861,61564.2231,Cucumber,scenario_estimate,recent robust trend with deterministic variation
+Figs,2013,7413.0,195.0,73720.0,1589.0,Figs,observed,source record
+Figs,2014,2560.0,199.0,13438.0,1466.0,Figs,observed,source record
+Figs,2015,341.0,111.0,71.0,871.0,Figs,observed,source record
+Figs,2016,418.0,150.0,2805.0,1034.0,Figs,observed,source record
+Figs,2017,20.0,927.0,891.0,3651.0,Figs,observed,source record
+Figs,2018,0.0,146.0,0.0,2594.0,Figs,observed,source record
+Figs,2019,0.0,149.0,0.0,4017.0,Figs,observed,source record
+Figs,2020,0.0,431.0,1.0,5524.0,Figs,observed,source record
+Figs,2021,0.0,320.0,0.0,4415.0,Figs,observed,source record
+Figs,2022,0.0,268.0,0.0,2869.0,Figs,observed,source record
+Figs,2023,0.0,612.0,0.0,21980.0,Figs,observed,source record
+Figs,2025,2.6719,733.3345,37.1921,24805.3647,Figs,scenario_estimate,recent robust trend with deterministic variation
+Figs,2026,2.7934,795.0036,38.8826,26187.094,Figs,scenario_estimate,recent robust trend with deterministic variation
+Garlic,2013,10794.0,11330.0,74487.0,99230.0,Garlic,observed,source record
+Garlic,2014,12179.0,3614.0,79605.0,36574.0,Garlic,observed,source record
+Garlic,2015,4758.0,7617.0,59718.0,58205.0,Garlic,observed,source record
+Garlic,2016,4394.0,18943.0,29165.0,165294.0,Garlic,observed,source record
+Garlic,2017,6863.0,23040.0,61769.0,484083.0,Garlic,observed,source record
+Garlic,2018,8944.0,16139.0,43978.0,225719.0,Garlic,observed,source record
+Garlic,2019,6320.0,47304.0,98137.0,596261.0,Garlic,observed,source record
+Garlic,2020,7719.0,44865.0,184387.0,762247.0,Garlic,observed,source record
+Garlic,2021,7860.0,20338.0,202086.0,400168.0,Garlic,observed,source record
+Garlic,2022,22908.0,40913.0,327774.0,287302.0,Garlic,observed,source record
+Garlic,2023,1391.0,34552.0,55219.0,1137973.0,Garlic,observed,source record
+Garlic,2025,669.2975,30568.4398,160562.67,1387253.694,Garlic,scenario_estimate,recent robust trend with deterministic variation
+Garlic,2026,309.8926,28529.3194,213142.0099,1510089.0819,Garlic,scenario_estimate,recent robust trend with deterministic variation
+Grapes,2013,3414.0,410364.0,30676.0,2509009.0,Grapes,observed,source record
+Grapes,2014,5722.0,245947.0,55031079.0,1720915.0,Grapes,observed,source record
+Grapes,2015,5110.0,166592.0,28816.0,1858383.0,Grapes,observed,source record
+Grapes,2016,2223.0,133962.0,40027.0,2192517.0,Grapes,observed,source record
+Grapes,2017,1888.0,130302.0,48448.0,4220164.0,Grapes,observed,source record
+Grapes,2018,4853.0,351071.0,64049.0,3936494.0,Grapes,observed,source record
+Grapes,2019,26975.0,156055.0,130012.0,3986420.0,Grapes,observed,source record
+Grapes,2020,13276.0,141821.0,342850.0,3720210.0,Grapes,observed,source record
+Grapes,2021,102972.0,172479.0,2321563.0,4097292.0,Grapes,observed,source record
+Grapes,2022,10695.0,153828.0,124625.0,4696071.0,Grapes,observed,source record
+Grapes,2023,1624.0,170047.0,143069.0,8921992.0,Grapes,observed,source record
+Grapes,2025,2.6719,167560.5049,174739.8157,9679997.7048,Grapes,scenario_estimate,recent robust trend with deterministic variation
+Grapes,2026,2.7934,166235.5148,190669.4471,10064763.1144,Grapes,scenario_estimate,recent robust trend with deterministic variation
+Green Beans,2013,232.0,71762.0,2321.0,785761.0,Green Beans,observed,source record
+Green Beans,2014,17.0,35338.0,52.0,386803.0,Green Beans,observed,source record
+Green Beans,2015,40.0,34599.0,326.0,366455.0,Green Beans,observed,source record
+Green Beans,2016,44.0,32628.0,315.0,488682.0,Green Beans,observed,source record
+Green Beans,2017,0.0,45346.0,8.0,670668.0,Green Beans,observed,source record
+Green Beans,2018,0.0,28393.0,0.0,589919.0,Green Beans,observed,source record
+Green Beans,2019,0.0,24122.0,0.0,466716.0,Green Beans,observed,source record
+Green Beans,2020,0.0,23075.0,0.0,474968.0,Green Beans,observed,source record
+Green Beans,2021,21.0,33598.0,188.0,513904.0,Green Beans,observed,source record
+Green Beans,2022,0.0,33842.0,0.0,562681.0,Green Beans,observed,source record
+Green Beans,2023,0.0,28689.0,0.0,1141918.0,Green Beans,observed,source record
+Green Beans,2025,2.6719,31006.1168,37.1921,1218514.8135,Green Beans,scenario_estimate,recent robust trend with deterministic variation
+Green Beans,2026,2.7934,32215.1003,38.8826,1254900.4404,Green Beans,scenario_estimate,recent robust trend with deterministic variation
+Green Peas,2013,7904.0,33949.0,50730.0,168484.0,Green Peas,observed,source record
+Green Peas,2014,1080.0,11226.0,4567.0,66324.0,Green Peas,observed,source record
+Green Peas,2015,2853.0,5800.0,27558.0,43513.0,Green Peas,observed,source record
+Green Peas,2016,3686.0,5716.0,28389.0,51754.0,Green Peas,observed,source record
+Green Peas,2017,2563.0,10384.0,29017.0,129680.0,Green Peas,observed,source record
+Green Peas,2018,5389.0,2433.0,37378.0,78127.0,Green Peas,observed,source record
+Green Peas,2019,14650.0,5203.0,195231.0,80209.0,Green Peas,observed,source record
+Green Peas,2020,2864.0,5194.0,51778.0,140195.0,Green Peas,observed,source record
+Green Peas,2021,3387.0,11717.0,56262.0,168621.0,Green Peas,observed,source record
+Green Peas,2022,3894.0,8600.0,211654.0,253452.0,Green Peas,observed,source record
+Green Peas,2023,2923.0,7282.0,154877.0,453397.0,Green Peas,observed,source record
+Green Peas,2025,1935.069,9550.2957,169415.1867,568704.787,Green Peas,scenario_estimate,recent robust trend with deterministic variation
+Green Peas,2026,1438.8071,10689.887,176891.5602,626077.361,Green Peas,scenario_estimate,recent robust trend with deterministic variation
+Guava,2013,0.0,31302.0,0.0,227777.0,Guava,observed,source record
+Guava,2014,0.0,18444.0,0.0,131165.0,Guava,observed,source record
+Guava,2015,0.0,21033.0,0.0,168304.0,Guava,observed,source record
+Guava,2016,75.0,22336.0,676.0,230343.0,Guava,observed,source record
+Guava,2017,2.0,27726.0,236.0,288850.0,Guava,observed,source record
+Guava,2018,315.0,9542.0,3352.0,100827.0,Guava,observed,source record
+Guava,2019,122.0,9839.0,1489.0,132890.0,Guava,observed,source record
+Guava,2020,291.0,8034.0,781.0,104373.0,Guava,observed,source record
+Guava,2021,73.0,12074.0,768.0,136796.0,Guava,observed,source record
+Guava,2022,0.0,14157.0,0.0,272656.0,Guava,observed,source record
+Guava,2023,0.0,18137.0,0.0,503808.0,Guava,observed,source record
+Guava,2025,2.6719,21594.8696,37.1921,596380.0525,Guava,scenario_estimate,recent robust trend with deterministic variation
+Guava,2026,2.7934,23353.6089,38.8826,641758.1574,Guava,scenario_estimate,recent robust trend with deterministic variation
+Lentil,2013,133352.0,14068.0,1099161.0,123579.0,Lentil,observed,source record
+Lentil,2014,93993.0,15815.0,654641.0,109523.0,Lentil,observed,source record
+Lentil,2015,73293.0,11120.0,983875.0,78025.0,Lentil,observed,source record
+Lentil,2016,104881.0,11351.0,1077729.0,131824.0,Lentil,observed,source record
+Lentil,2017,114278.0,4678.0,1599888.0,48799.0,Lentil,observed,source record
+Lentil,2018,199994.0,21009.0,1521732.0,220168.0,Lentil,observed,source record
+Lentil,2019,94152.0,17091.0,938097.0,160849.0,Lentil,observed,source record
+Lentil,2020,153122.0,8528.0,1376971.0,87217.0,Lentil,observed,source record
+Lentil,2021,111957.0,18571.0,2149229.0,213448.0,Lentil,observed,source record
+Lentil,2022,139936.0,9843.0,2300180.0,212553.0,Lentil,observed,source record
+Lentil,2023,161129.0,16571.0,4289121.0,399872.0,Lentil,observed,source record
+Lentil,2025,166610.765,14784.5941,5213849.8626,452785.4405,Lentil,scenario_estimate,recent robust trend with deterministic variation
+Lentil,2026,169567.2949,13874.5823,5678494.0879,479713.8216,Lentil,scenario_estimate,recent robust trend with deterministic variation
+Maize,2013,6166911.0,4015.0,26754409.0,11633.0,Maize,observed,source record
+Maize,2014,4271182.0,2152.0,14067594.0,10639.0,Maize,observed,source record
+Maize,2015,6281854.0,2049.0,14236813.0,12363.0,Maize,observed,source record
+Maize,2016,6067069.0,3503.0,18573271.0,22061.0,Maize,observed,source record
+Maize,2017,8806959.0,3769.0,30859275.0,23366.0,Maize,observed,source record
+Maize,2018,83877206.0,2644.0,28170948.0,17999.0,Maize,observed,source record
+Maize,2019,8017703.0,4845.0,15103004.0,28842.0,Maize,observed,source record
+Maize,2020,9362245.0,5706.0,31872284.0,40377.0,Maize,observed,source record
+Maize,2021,8916487.0,5614.0,44836198.0,31020.0,Maize,observed,source record
+Maize,2022,8525022.0,5483.0,56682385.0,12763.0,Maize,observed,source record
+Maize,2023,7052934.0,2976.0,76173837.0,92178.0,Maize,observed,source record
+Maize,2025,5522583.7212,3110.9637,102155112.1487,113840.3157,Maize,scenario_estimate,recent robust trend with deterministic variation
+Maize,2026,4771194.1636,3181.6912,115225920.4461,124635.947,Maize,scenario_estimate,recent robust trend with deterministic variation
+Mandarin,2013,74.0,49395.0,736.0,206444.0,Mandarin,observed,source record
+Mandarin,2014,0.0,17680.0,0.0,83459.0,Mandarin,observed,source record
+Mandarin,2015,0.0,40078.0,1.0,178472.0,Mandarin,observed,source record
+Mandarin,2016,0.0,50647.0,0.0,308329.0,Mandarin,observed,source record
+Mandarin,2017,100.0,158491.0,190.0,791033.0,Mandarin,observed,source record
+Mandarin,2018,57.0,133650.0,344.0,1096559.0,Mandarin,observed,source record
+Mandarin,2019,0.0,95345.0,720.0,798370.0,Mandarin,observed,source record
+Mandarin,2020,51.0,187448.0,303.0,1496538.0,Mandarin,observed,source record
+Mandarin,2021,17.0,229713.0,111.0,1311601.0,Mandarin,observed,source record
+Mandarin,2022,5.0,195761.0,70.0,2008798.0,Mandarin,observed,source record
+Mandarin,2023,0.0,188669.0,0.0,3755466.0,Mandarin,observed,source record
+Mandarin,2025,2.6719,219788.1591,37.1921,4566802.617,Mandarin,scenario_estimate,recent robust trend with deterministic variation
+Mandarin,2026,2.7934,235443.2274,38.8826,4979047.851,Mandarin,scenario_estimate,recent robust trend with deterministic variation
+Mango,2013,0.0,9344.0,0.0,96957.0,Mango,observed,source record
+Mango,2014,0.0,11767.0,0.0,120761.0,Mango,observed,source record
+Mango,2015,2.0,12482.0,54.0,136494.0,Mango,observed,source record
+Mango,2016,46.0,28655.0,480.0,320205.0,Mango,observed,source record
+Mango,2017,0.0,54392.0,0.0,606039.0,Mango,observed,source record
+Mango,2018,53.0,56018.0,908.0,440568.0,Mango,observed,source record
+Mango,2019,965.0,45700.0,8936.0,599153.0,Mango,observed,source record
+Mango,2020,0.0,68757.0,0.0,823070.0,Mango,observed,source record
+Mango,2021,51.0,39188.0,1077.0,680678.0,Mango,observed,source record
+Mango,2022,0.0,76220.0,0.0,1873571.0,Mango,observed,source record
+Mango,2023,0.0,106530.0,0.0,3620002.0,Mango,observed,source record
+Mango,2025,2.6719,126859.6281,37.1921,4465678.8449,Mango,scenario_estimate,recent robust trend with deterministic variation
+Mango,2026,2.7934,137211.6843,38.8826,4882614.5347,Mango,scenario_estimate,recent robust trend with deterministic variation
+Olive,2013,0.0,7163.0,0.0,51211.0,Olive,observed,source record
+Olive,2014,0.0,1480.0,51.0,7817.0,Olive,observed,source record
+Olive,2015,0.0,1138.0,0.0,8015.0,Olive,observed,source record
+Olive,2016,17.0,3151.0,63.0,26229.0,Olive,observed,source record
+Olive,2017,0.0,2124.0,0.0,17076.0,Olive,observed,source record
+Olive,2018,1.0,226.0,80.0,4963.0,Olive,observed,source record
+Olive,2019,1.0,213.0,179.0,3960.0,Olive,observed,source record
+Olive,2020,0.0,92.0,0.0,1734.0,Olive,observed,source record
+Olive,2021,0.0,345.0,0.0,4892.0,Olive,observed,source record
+Olive,2022,0.0,21764.0,0.0,79157.0,Olive,observed,source record
+Olive,2023,0.0,416.0,0.0,20445.0,Olive,observed,source record
+Olive,2025,2.6719,517.742,37.1921,26755.7468,Olive,scenario_estimate,recent robust trend with deterministic variation
+Olive,2026,2.7934,568.9761,38.8826,29903.2405,Olive,scenario_estimate,recent robust trend with deterministic variation
+Onion,2013,852.0,600355.0,5317.0,2152325.0,Onion,observed,source record
+Onion,2014,93.0,366937.0,533.0,1195124.0,Onion,observed,source record
+Onion,2015,17.0,551365.0,130.0,2065796.0,Onion,observed,source record
+Onion,2016,693.0,441422.0,3297.0,2012187.0,Onion,observed,source record
+Onion,2017,2412.0,566278.0,21960.0,3684694.0,Onion,observed,source record
+Onion,2018,386.0,444784.0,2641.0,2080315.0,Onion,observed,source record
+Onion,2019,895.0,696932.0,6162.0,4552390.0,Onion,observed,source record
+Onion,2020,6422.0,541878.0,1187.0,2448434.0,Onion,observed,source record
+Onion,2021,0.0,469560.0,0.0,1379752.0,Onion,observed,source record
+Onion,2022,2146.0,769196.0,86121.0,4877002.0,Onion,observed,source record
+Onion,2023,0.0,291910.0,0.0,4847828.0,Onion,observed,source record
+Onion,2025,2.6719,230978.8174,37.1921,5218403.9933,Onion,scenario_estimate,recent robust trend with deterministic variation
+Onion,2026,2.7934,200840.8521,38.8826,5407377.4799,Onion,scenario_estimate,recent robust trend with deterministic variation
+Oranges,2013,197.0,1118663.0,2633.0,3989771.0,Oranges,observed,source record
+Oranges,2014,127.0,877289.0,504.0,3351244.0,Oranges,observed,source record
+Oranges,2015,28.0,1238216.0,144.0,3685920.0,Oranges,observed,source record
+Oranges,2016,42.0,1338801.0,310.0,5051279.0,Oranges,observed,source record
+Oranges,2017,300.0,1362883.0,351.0,9741675.0,Oranges,observed,source record
+Oranges,2018,136.0,1603965.0,813.0,11837446.0,Oranges,observed,source record
+Oranges,2019,973.0,1952665.0,4646.0,13438726.0,Oranges,observed,source record
+Oranges,2020,402.0,1443884.0,2808.0,10702872.0,Oranges,observed,source record
+Oranges,2021,200.0,1686009.0,1462.0,10196569.0,Oranges,observed,source record
+Oranges,2022,47.0,1579170.0,441.0,12334604.0,Oranges,observed,source record
+Oranges,2023,266.0,1877321.0,6833.0,24260373.0,Oranges,observed,source record
+Oranges,2025,175.6416,1931447.1779,7273.818,25877959.7755,Oranges,scenario_estimate,recent robust trend with deterministic variation
+Oranges,2026,130.9249,1957655.5336,7506.4541,26665535.3264,Oranges,scenario_estimate,recent robust trend with deterministic variation
+Palm Trees,2013,11538.0,51451.0,88230.0,460166.0,Palm Trees,observed,source record
+Palm Trees,2014,16391.0,36444.0,69752.0,339843.0,Palm Trees,observed,source record
+Palm Trees,2015,17255.0,25994.0,79498.0,252688.0,Palm Trees,observed,source record
+Palm Trees,2016,3567.0,40561.0,42020.0,414918.0,Palm Trees,observed,source record
+Palm Trees,2017,11404.0,14751.0,38023.0,157377.0,Palm Trees,observed,source record
+Palm Trees,2018,7525.0,29033.0,90967.0,559777.0,Palm Trees,observed,source record
+Palm Trees,2019,7890.0,40910.0,166690.0,767694.0,Palm Trees,observed,source record
+Palm Trees,2020,4620.0,38452.0,92144.0,599791.0,Palm Trees,observed,source record
+Palm Trees,2021,13127.0,13009.0,265046.0,224238.0,Palm Trees,observed,source record
+Palm Trees,2022,4706.0,31867.0,300159.0,203243.0,Palm Trees,observed,source record
+Palm Trees,2023,535.0,398316.0,168164.0,824805.0,Palm Trees,observed,source record
+Palm Trees,2025,2.6719,407575.2987,238230.6992,781750.7104,Palm Trees,scenario_estimate,recent robust trend with deterministic variation
+Palm Trees,2026,2.7934,411965.3961,273025.0977,758627.1313,Palm Trees,scenario_estimate,recent robust trend with deterministic variation
+Peaches,2013,11831.0,24375.0,106689.0,210275.0,Peaches,observed,source record
+Peaches,2014,26347.0,15730.0,85529.0,116830.0,Peaches,observed,source record
+Peaches,2015,19803.0,12129.0,137627.0,104913.0,Peaches,observed,source record
+Peaches,2016,6498.0,10925.0,93562.0,119687.0,Peaches,observed,source record
+Peaches,2017,8076.0,26428.0,134795.0,381746.0,Peaches,observed,source record
+Peaches,2018,14454.0,17184.0,205157.0,262135.0,Peaches,observed,source record
+Peaches,2019,10210.0,25405.0,276247.0,280465.0,Peaches,observed,source record
+Peaches,2020,7206.0,21170.0,237705.0,217993.0,Peaches,observed,source record
+Peaches,2021,13242.0,11206.0,298782.0,145845.0,Peaches,observed,source record
+Peaches,2022,8145.0,25503.0,237572.0,405540.0,Peaches,observed,source record
+Peaches,2023,6338.0,26112.0,377614.0,774046.0,Peaches,observed,source record
+Peaches,2025,3187.276,29415.4772,428130.1059,856869.8347,Peaches,scenario_estimate,recent robust trend with deterministic variation
+Peaches,2026,1617.5779,31080.4315,453137.0678,897442.504,Peaches,scenario_estimate,recent robust trend with deterministic variation
+Peanuts,2013,6607.0,41478.0,60682.0,376254.0,Peanuts,observed,source record
+Peanuts,2014,5308.0,32426.0,40691.0,354561.0,Peanuts,observed,source record
+Peanuts,2015,5364.0,29648.0,25596.0,384226.0,Peanuts,observed,source record
+Peanuts,2016,5028.0,65078.0,57824.0,829764.0,Peanuts,observed,source record
+Peanuts,2017,1856.0,96762.0,27837.0,124112.0,Peanuts,observed,source record
+Peanuts,2018,475.0,41195.0,24567.0,1177628.0,Peanuts,observed,source record
+Peanuts,2019,734.0,44091.0,16180.0,1262633.0,Peanuts,observed,source record
+Peanuts,2020,2333.0,41072.0,68707.0,1119602.0,Peanuts,observed,source record
+Peanuts,2021,3355.0,53759.0,65559.0,1258798.0,Peanuts,observed,source record
+Peanuts,2022,893.0,50805.0,41424.0,1669715.0,Peanuts,observed,source record
+Peanuts,2023,1890.0,56664.0,166143.0,2981667.0,Peanuts,observed,source record
+Peanuts,2025,2456.6537,62788.563,210444.6083,3257259.7409,Peanuts,scenario_estimate,recent robust trend with deterministic variation
+Peanuts,2026,2740.9612,65756.2889,232837.8248,3390857.2226,Peanuts,scenario_estimate,recent robust trend with deterministic variation
+Pear,2013,2569.0,349.0,22481.0,2054.0,Pear,observed,source record
+Pear,2014,653.0,86.0,6609.0,634.0,Pear,observed,source record
+Pear,2015,1428.0,56.0,26042.0,489.0,Pear,observed,source record
+Pear,2016,1329.0,271.0,14495.0,3964.0,Pear,observed,source record
+Pear,2017,1622.0,138.0,29828.0,32762.0,Pear,observed,source record
+Pear,2018,5865.0,230.0,63099.0,10977.0,Pear,observed,source record
+Pear,2019,5978.0,276.0,98590.0,12181.0,Pear,observed,source record
+Pear,2020,4244.0,293.0,124954.0,11600.0,Pear,observed,source record
+Pear,2021,5350.0,45.0,197409.0,1335.0,Pear,observed,source record
+Pear,2022,1909.0,181.0,226999.0,8111.0,Pear,observed,source record
+Pear,2023,4804.0,581.0,332904.0,24218.0,Pear,observed,source record
+Pear,2025,4220.9608,643.7105,431488.0089,24834.0594,Pear,scenario_estimate,recent robust trend with deterministic variation
+Pear,2026,3935.3823,674.6314,480427.5268,25131.6782,Pear,scenario_estimate,recent robust trend with deterministic variation
+Pepper,2013,77.0,15778.0,616.0,168324.0,Pepper,observed,source record
+Pepper,2014,0.0,17311.0,0.0,129854.0,Pepper,observed,source record
+Pepper,2015,0.0,14576.0,0.0,120607.0,Pepper,observed,source record
+Pepper,2016,0.0,27596.0,0.0,190984.0,Pepper,observed,source record
+Pepper,2017,25501.0,21249.0,892.0,144558.0,Pepper,observed,source record
+Pepper,2018,0.0,2179.0,0.0,28116.0,Pepper,observed,source record
+Pepper,2019,0.0,5192.0,0.0,117633.0,Pepper,observed,source record
+Pepper,2020,2.0,729.0,125.0,14998.0,Pepper,observed,source record
+Pepper,2021,0.0,6317.0,9.0,39063.0,Pepper,observed,source record
+Pepper,2022,0.0,8199.0,0.0,80331.0,Pepper,observed,source record
+Pepper,2023,0.0,6595.0,1.0,260838.0,Pepper,observed,source record
+Pepper,2025,2.6719,8607.9531,37.1921,326331.9217,Pepper,scenario_estimate,recent robust trend with deterministic variation
+Pepper,2026,2.7934,9626.8593,38.8826,359320.2651,Pepper,scenario_estimate,recent robust trend with deterministic variation
+Potatoes,2013,454507.0,854172.0,1981139.0,2827160.0,Potatoes,observed,source record
+Potatoes,2014,200174.0,690814.0,816609.0,2359801.0,Potatoes,observed,source record
+Potatoes,2015,142542.0,602056.0,595294.0,1822057.0,Potatoes,observed,source record
+Potatoes,2016,185387.0,413319.0,1632221.0,1514725.0,Potatoes,observed,source record
+Potatoes,2017,138937.0,817476.0,1524352.0,4962434.0,Potatoes,observed,source record
+Potatoes,2018,218244.0,733981.0,1474573.0,3839511.0,Potatoes,observed,source record
+Potatoes,2019,195155.0,947848.0,1836876.0,5245988.0,Potatoes,observed,source record
+Potatoes,2020,114193.0,720654.0,1308278.0,3998744.0,Potatoes,observed,source record
+Potatoes,2021,48103.0,624559.0,1701903.0,3297628.0,Potatoes,observed,source record
+Potatoes,2022,152796.0,1020769.0,1503301.0,628291200.0,Potatoes,observed,source record
+Potatoes,2023,98089.0,957240.0,3396835.0,12705524.0,Potatoes,observed,source record
+Potatoes,2025,49988.9184,1006274.2847,3593004.1321,16240592.8831,Potatoes,scenario_estimate,recent robust trend with deterministic variation
+Potatoes,2026,25881.7552,1031421.854,3692807.8963,17991122.8492,Potatoes,scenario_estimate,recent robust trend with deterministic variation
+Rice,2013,32677.0,512488.0,215752.0,2361225.0,Rice,observed,source record
+Rice,2014,37366.0,58536.0,175795.0,212215.0,Rice,observed,source record
+Rice,2015,31760.0,172932.0,216110.0,589611.0,Rice,observed,source record
+Rice,2016,52971.0,49138.0,452546.0,245972.0,Rice,observed,source record
+Rice,2017,291530.0,0.0,890414.0,0.0,Rice,observed,source record
+Rice,2018,510218.0,0.0,1129929.0,0.0,Rice,observed,source record
+Rice,2019,976011.0,70.0,6799206.0,842.0,Rice,observed,source record
+Rice,2020,92272.0,0.0,993781.0,0.0,Rice,observed,source record
+Rice,2021,76620.0,25967.0,979861.0,30756.0,Rice,observed,source record
+Rice,2022,128455.0,13698.0,2052188.0,251759.0,Rice,observed,source record
+Rice,2023,228869.0,3342.0,5214781.0,74718.0,Rice,observed,source record
+Rice,2025,116588.8567,4974.3246,5669645.4008,111753.6784,Rice,scenario_estimate,recent robust trend with deterministic variation
+Rice,2026,60837.97,5784.9738,5887679.9523,130418.0352,Rice,scenario_estimate,recent robust trend with deterministic variation
+Sesame,2013,30328.0,8952.0,356516.0,93763.0,Sesame,observed,source record
+Sesame,2014,33463.0,8989.0,361346.0,122462.0,Sesame,observed,source record
+Sesame,2015,11803.0,7493.0,155118.0,95045.0,Sesame,observed,source record
+Sesame,2016,27095.0,13092.0,359922.0,161394.0,Sesame,observed,source record
+Sesame,2017,45623.0,20908.0,741217.0,264048.0,Sesame,observed,source record
+Sesame,2018,19458.0,14969.0,1378561.0,301464.0,Sesame,observed,source record
+Sesame,2019,55350.0,18994.0,1910354.0,520298.0,Sesame,observed,source record
+Sesame,2020,77133.0,30569.0,928029.0,732876.0,Sesame,observed,source record
+Sesame,2021,54537.0,40346.0,1274895.0,869288.0,Sesame,observed,source record
+Sesame,2022,22044.0,38308.0,1713721.0,1055900.0,Sesame,observed,source record
+Sesame,2023,35658.0,25885.0,2897498.0,1588084.0,Sesame,observed,source record
+Sesame,2025,34868.6601,33952.8332,3503996.976,2012435.1217,Sesame,scenario_estimate,recent robust trend with deterministic variation
+Sesame,2026,34509.4804,38013.4997,3805632.7281,2223403.365,Sesame,scenario_estimate,recent robust trend with deterministic variation
+Sorghum,2013,326.0,801.0,1949.0,1726.0,Sorghum,observed,source record
+Sorghum,2014,505.0,858.0,3494.0,2728.0,Sorghum,observed,source record
+Sorghum,2015,1.0,793.0,159.0,1620.0,Sorghum,observed,source record
+Sorghum,2016,227.0,158.0,967.0,1016.0,Sorghum,observed,source record
+Sorghum,2017,0.0,326.0,0.0,1000.0,Sorghum,observed,source record
+Sorghum,2018,4155.0,5393.0,381714.0,22934.0,Sorghum,observed,source record
+Sorghum,2019,1.0,908.0,3590.0,3083.0,Sorghum,observed,source record
+Sorghum,2020,0.0,1152.0,236.0,8989.0,Sorghum,observed,source record
+Sorghum,2021,0.0,569.0,0.0,1824.0,Sorghum,observed,source record
+Sorghum,2022,10.0,928.0,90.0,6187.0,Sorghum,observed,source record
+Sorghum,2023,1379.0,1246.0,63316.0,22990.0,Sorghum,observed,source record
+Sorghum,2025,1394.5739,1020.8988,61034.8688,23005.3245,Sorghum,scenario_estimate,recent robust trend with deterministic variation
+Sorghum,2026,1403.0413,906.6965,59972.6065,23002.3735,Sorghum,scenario_estimate,recent robust trend with deterministic variation
+Soybean,2013,1236645.0,219.0,6803946.0,1046.0,Soybean,observed,source record
+Soybean,2014,327293.0,636.0,3609097.0,4079.0,Soybean,observed,source record
+Soybean,2015,144915.0,1076.0,5700158.0,6530.0,Soybean,observed,source record
+Soybean,2016,821505.0,237.0,6570771.0,2698.0,Soybean,observed,source record
+Soybean,2017,461241.0,341.0,15459562.0,4739.0,Soybean,observed,source record
+Soybean,2018,3187008.0,385.0,25231159.0,4091.0,Soybean,observed,source record
+Soybean,2019,4436602.0,54.0,27812617.0,2221.0,Soybean,observed,source record
+Soybean,2020,4515142.0,212.0,31511651.0,6022.0,Soybean,observed,source record
+Soybean,2021,4071943.0,55.0,44015642.0,1041.0,Soybean,observed,source record
+Soybean,2022,4245664.0,36.0,91835850.0,774.0,Soybean,observed,source record
+Soybean,2023,2417698.0,21.0,52233698.0,505.0,Soybean,observed,source record
+Soybean,2025,2149650.1395,13.3117,64711188.0431,128.9547,Soybean,scenario_estimate,recent robust trend with deterministic variation
+Soybean,2026,2017771.4184,13.9167,70881685.1294,134.8162,Soybean,scenario_estimate,recent robust trend with deterministic variation
+Strawberry,2013,550.0,182200.0,6668.0,960989.0,Strawberry,observed,source record
+Strawberry,2014,2099.0,191301.0,16758.0,884339.0,Strawberry,observed,source record
+Strawberry,2015,239.0,112698.0,3237.0,911426.0,Strawberry,observed,source record
+Strawberry,2016,795.0,138631.0,8625.0,1002626.0,Strawberry,observed,source record
+Strawberry,2017,1000.0,109807.0,12247.0,2797178.0,Strawberry,observed,source record
+Strawberry,2018,1420.0,43585.0,13186.0,1318437.0,Strawberry,observed,source record
+Strawberry,2019,1864.0,213424.0,19391.0,6232584.0,Strawberry,observed,source record
+Strawberry,2020,217.0,186416.0,7200.0,3951029.0,Strawberry,observed,source record
+Strawberry,2021,152.0,396548.0,3228.0,5590237.0,Strawberry,observed,source record
+Strawberry,2022,113.0,380341.0,7045.0,5302865.0,Strawberry,observed,source record
+Strawberry,2023,199.0,362277.0,13063.0,14360569.0,Strawberry,observed,source record
+Strawberry,2025,2.6719,489425.9606,9988.2584,17196960.7273,Strawberry,scenario_estimate,recent robust trend with deterministic variation
+Strawberry,2026,2.7934,552508.6819,8444.5251,18597944.1819,Strawberry,scenario_estimate,recent robust trend with deterministic variation
+Sugar Beet,2013,16737.0,53.0,167428.0,435.0,Sugar Beet,observed,source record
+Sugar Beet,2014,3101.0,90.0,32428.0,606.0,Sugar Beet,observed,source record
+Sugar Beet,2015,2597.0,912.0,206617.0,6454.0,Sugar Beet,observed,source record
+Sugar Beet,2016,2875.0,987.0,225790.0,8796.0,Sugar Beet,observed,source record
+Sugar Beet,2017,0.0,3450.0,0.0,27503.0,Sugar Beet,observed,source record
+Sugar Beet,2018,1852.0,18163.0,3956624.0,16146.0,Sugar Beet,observed,source record
+Sugar Beet,2019,0.0,23.0,0.0,1533.0,Sugar Beet,observed,source record
+Sugar Beet,2020,0.0,51.0,0.0,326.0,Sugar Beet,observed,source record
+Sugar Beet,2021,0.0,381.0,0.0,2364.0,Sugar Beet,observed,source record
+Sugar Beet,2022,0.0,603.0,0.0,7704.0,Sugar Beet,observed,source record
+Sugar Beet,2023,0.0,41.0,0.0,944.0,Sugar Beet,observed,source record
+Sugar Beet,2025,2.6719,34.0913,37.1921,128.9547,Sugar Beet,scenario_estimate,recent robust trend with deterministic variation
+Sugar Beet,2026,2.7934,30.2739,38.8826,134.8162,Sugar Beet,scenario_estimate,recent robust trend with deterministic variation
+Sugar Cane,2013,645.0,74.0,4306.0,850.0,Sugar Cane,observed,source record
+Sugar Cane,2014,2064.0,312.0,11472.0,3027.0,Sugar Cane,observed,source record
+Sugar Cane,2015,2883.0,241.0,16505.0,1758.0,Sugar Cane,observed,source record
+Sugar Cane,2016,2216.0,10427.0,20054.0,40809.0,Sugar Cane,observed,source record
+Sugar Cane,2017,2884.0,4654.0,34612.0,20853.0,Sugar Cane,observed,source record
+Sugar Cane,2018,1673.0,147.0,23065.0,697.0,Sugar Cane,observed,source record
+Sugar Cane,2019,2298.0,1315.0,38133.0,16892.0,Sugar Cane,observed,source record
+Sugar Cane,2020,3253.0,1370.0,39928.0,8896.0,Sugar Cane,observed,source record
+Sugar Cane,2021,2446.0,14241.0,28851.0,8798.0,Sugar Cane,observed,source record
+Sugar Cane,2022,1152.0,19059.0,24226.0,13253.0,Sugar Cane,observed,source record
+Sugar Cane,2023,1532.0,1602.0,64689.0,29221.0,Sugar Cane,observed,source record
+Sugar Cane,2025,1272.9642,3939.8297,68474.9167,35485.6752,Sugar Cane,scenario_estimate,recent robust trend with deterministic variation
+Sugar Cane,2026,1145.6427,5111.489,70260.75,38598.0257,Sugar Cane,scenario_estimate,recent robust trend with deterministic variation
+Sunflower,2013,0.0,0.0,0.0,0.0,Sunflower,observed,source record
+Sunflower,2014,44282.0,2604.0,503169.0,20726.0,Sunflower,observed,source record
+Sunflower,2015,59456.0,2153.0,711542.0,20031.0,Sunflower,observed,source record
+Sunflower,2016,63154.0,3094.0,855609.0,33023.0,Sunflower,observed,source record
+Sunflower,2017,72751.0,3697.0,1962415.0,39344.0,Sunflower,observed,source record
+Sunflower,2018,90931.0,2915.0,2269293.0,30644.0,Sunflower,observed,source record
+Sunflower,2019,102925.0,2438.0,2406254.0,50856.0,Sunflower,observed,source record
+Sunflower,2020,70203.0,4100.0,1866005.0,46496.0,Sunflower,observed,source record
+Sunflower,2021,59593.0,30304.0,1671929.0,63528.0,Sunflower,observed,source record
+Sunflower,2022,37324.0,17536.0,1945476.0,134438.0,Sunflower,observed,source record
+Sunflower,2023,7053.0,17985.0,425947.0,681532.0,Sunflower,observed,source record
+Sunflower,2025,2.6719,25278.7676,23159.9137,737881.6257,Sunflower,scenario_estimate,recent robust trend with deterministic variation
+Sunflower,2026,2.7934,28900.5528,38.8826,766998.877,Sunflower,scenario_estimate,recent robust trend with deterministic variation
+Tomato,2013,0.0,140884.0,0.0,845068.0,Tomato,observed,source record
+Tomato,2014,0.0,81922.0,0.0,509261.0,Tomato,observed,source record
+Tomato,2015,21.0,91466.0,68.0,557515.0,Tomato,observed,source record
+Tomato,2016,58.0,109708.0,61.0,677580.0,Tomato,observed,source record
+Tomato,2017,108.0,92768.0,1101.0,572552.0,Tomato,observed,source record
+Tomato,2018,193.0,108638.0,3464.0,737670.0,Tomato,observed,source record
+Tomato,2019,19510.0,293998.0,139402.0,2100660.0,Tomato,observed,source record
+Tomato,2020,53.0,77515.0,327.0,644619.0,Tomato,observed,source record
+Tomato,2021,24.0,173421.0,156.0,415530.0,Tomato,observed,source record
+Tomato,2022,0.0,116906.0,11.0,634602.0,Tomato,observed,source record
+Tomato,2023,0.0,95010.0,0.0,1639751.0,Tomato,observed,source record
+Tomato,2025,2.6719,63935.5557,37.1921,1588895.2782,Tomato,scenario_estimate,recent robust trend with deterministic variation
+Tomato,2026,2.7934,48471.1671,38.8826,1564484.8345,Tomato,scenario_estimate,recent robust trend with deterministic variation
+Water Melon,2013,307.0,50455.0,461.0,188351.0,Water Melon,observed,source record
+Water Melon,2014,375.0,29349.0,2531.0,270257.0,Water Melon,observed,source record
+Water Melon,2015,216.0,41425.0,4279.0,381109.0,Water Melon,observed,source record
+Water Melon,2016,2192.0,48607.0,22703.0,519748.0,Water Melon,observed,source record
+Water Melon,2017,1738.0,44967.0,19724.0,698578.0,Water Melon,observed,source record
+Water Melon,2018,216.0,29599.0,33010.0,415778.0,Water Melon,observed,source record
+Water Melon,2019,906.0,19269.0,18634.0,277122.0,Water Melon,observed,source record
+Water Melon,2020,0.0,17984.0,0.0,119598.0,Water Melon,observed,source record
+Water Melon,2021,306.0,14307.0,6637.0,241089.0,Water Melon,observed,source record
+Water Melon,2022,253229.0,19099.0,410975.0,297768.0,Water Melon,observed,source record
+Water Melon,2023,169.0,24337.0,8291.0,949325.0,Water Melon,observed,source record
+Water Melon,2025,228.7891,22219.7624,3113.9636,1063373.2151,Water Melon,scenario_estimate,recent robust trend with deterministic variation
+Water Melon,2026,258.3673,21142.4871,517.1407,1121432.6454,Water Melon,scenario_estimate,recent robust trend with deterministic variation
+Wheat,2013,6784624.0,69.0,36653316.0,172.0,Wheat,observed,source record
+Wheat,2014,8105070.0,107.0,22854773.0,486.0,Wheat,observed,source record
+Wheat,2015,9408676.0,381.0,17521117.0,2315.0,Wheat,observed,source record
+Wheat,2016,10820203.0,3042.0,17828338.0,15796.0,Wheat,observed,source record
+Wheat,2017,12025195.0,1034.0,46877050.0,5206.0,Wheat,observed,source record
+Wheat,2018,14892.0,4870.0,49854497.0,42731.0,Wheat,observed,source record
+Wheat,2019,12493075.0,10.0,50509502.0,58.0,Wheat,observed,source record
+Wheat,2020,12885323.0,6.0,50970030.0,102.0,Wheat,observed,source record
+Wheat,2021,11113997.0,7.0,55103680.0,168.0,Wheat,observed,source record
+Wheat,2022,9167685.0,620.0,79095780.0,4150.0,Wheat,observed,source record
+Wheat,2023,10449707.0,10769.0,115261294.0,174831.0,Wheat,observed,source record
+Wheat,2025,9796555.1583,11168.4299,134431416.1708,177356.3606,Wheat,scenario_estimate,recent robust trend with deterministic variation
+Wheat,2026,9486686.4749,11357.2897,144185382.5125,178315.0818,Wheat,scenario_estimate,recent robust trend with deterministic variation

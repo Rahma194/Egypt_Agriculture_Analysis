@@ -1,0 +1,24 @@
+targets:
+  production:
+    status: approved
+    grain: crop-governorate-season-year
+    minimum_distinct_years: 8
+  yield:
+    status: approved_experimental
+    filters:
+      area_positive: true
+      production_positive: true
+      yield_positive: true
+    grain: crop-governorate-season-year
+    minimum_distinct_years: 8
+  area:
+    status: experimental_limited
+  crop_water:
+    status: rejected
+    reason: undocumented_units_and_missing_values
+  governorate_water:
+    status: rejected
+    reason: undocumented_units_and_source_distinctions
+  success_probability:
+    status: rejected
+    reason: no_defensible_success_label

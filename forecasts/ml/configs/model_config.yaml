@@ -1,0 +1,14 @@
+models:
+  ridge_numpy:
+    alpha: 10.0
+    preprocessing: training-fitted median imputation and numeric standardization conceptually documented in code
+baselines:
+  - persistence
+  - historical_mean
+  - trend
+validation:
+  training_end: 2021
+  validation_year: 2022
+  test_year: 2023
+excluded_test_year: 2024
+random_seed: 42
