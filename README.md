@@ -8,13 +8,13 @@ An end-to-end data analytics project focused on Egypt’s agriculture sector, in
 
 > DEPI graduation project.
 
-![Project infographic](Final Requirements\Infographic.png)
+![Project infographic](<Final Requirements/Infographic.png>)
 
 ## Project links
 
 - **Documentation:** [DEPI_Documentation_Final.pdf](Final%20Requirements/DEPI_Documentation_Final.pdf)
 - **Dashboard:** [link](https://app.powerbi.com/view?r=eyJrIjoiYWZiNDI0MTMtYjIwMi00Mzg0LTg2OGYtMmU5YjdhMTBiNmJkIiwidCI6ImI5YmNmYTI2LWI2MzctNGUzMy05M2E4LTY5OWIxNGJlODNhYiIsImMiOjh9)
-- **Presentation:** [link] (https://canva.link/h91mx693eihzk2i)
+- **Presentation:** [link](https://canva.link/h91mx693eihzk2i)
 
 ---
 
