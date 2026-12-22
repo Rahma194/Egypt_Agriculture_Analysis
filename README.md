@@ -13,7 +13,7 @@ An end-to-end data analytics project focused on Egypt’s agriculture sector, in
 ## Project links
 
 - **Documentation:** [DEPI_Documentation_Final.pdf](Final%20Requirements/DEPI_Documentation_Final.pdf)
-- **Dashboard:** [link](https://app.powerbi.com/view?r=eyJrIjoiMTE3M2QxYTYtNWQ3MC00OGMyLWJjNWMtMGRiOTA2NzZiYzk5IiwidCI6ImI5YmNmYTI2LWI2MzctNGUzMy05M2E4LTY5OWIxNGJlODNhYiIsImMiOjh9)
+- **Dashboard:** [link](https://app.powerbi.com/view?r=eyJrIjoiMTE3M2QxYTYtNWQ3MC00OGMyLWJjNWMtMGRiOTA2NzZiYzk5IiwidCI6ImI5YmNmYTI2LWI2MzctNGUzMy05M2E4LTY5OWIxNGJlODNhYiIsImMiOjh9&pageName=8378b71fbd72dd5a55e0)
 - **Presentation:** [link](https://canva.link/h91mx693eihzk2i)
 
 ---
@@ -95,7 +95,7 @@ Egypt Agriculture Analysis
 
 ## Power BI dashboard
 
-Eight pages built on one shared layout (fixed sidebar, KPI row, chart grid).[Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTE3M2QxYTYtNWQ3MC00OGMyLWJjNWMtMGRiOTA2NzZiYzk5IiwidCI6ImI5YmNmYTI2LWI2MzctNGUzMy05M2E4LTY5OWIxNGJlODNhYiIsImMiOjh9).
+Eight pages built on one shared layout (fixed sidebar, KPI row, chart grid).[Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTE3M2QxYTYtNWQ3MC00OGMyLWJjNWMtMGRiOTA2NzZiYzk5IiwidCI6ImI5YmNmYTI2LWI2MzctNGUzMy05M2E4LTY5OWIxNGJlODNhYiIsImMiOjh9&pageName=8378b71fbd72dd5a55e0).
 
 | Page | Question it answers |
 |---|---|
